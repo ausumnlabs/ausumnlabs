@@ -13,7 +13,8 @@ import { JsonLd } from '@/components/ui';
 import { SITE } from '@/lib/site';
 import { orgLd } from '@/lib/seo';
 
-const GA = process.env.NEXT_PUBLIC_GA_ID;
+const rawGa = process.env.NEXT_PUBLIC_GA_ID?.trim();
+const GA = rawGa && /^(G|AW|GT)-[A-Z0-9-]+$/i.test(rawGa) ? rawGa : undefined;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),

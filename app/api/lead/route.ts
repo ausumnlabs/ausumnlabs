@@ -12,8 +12,16 @@ function limited(ip: string) {
   const now = Date.now();
   const list = (hits.get(ip) || []).filter((t) => now - t < WINDOW);
   list.push(now);
+  hits.delete(ip);
   hits.set(ip, list);
-  if (hits.size > 5000) for (const [k, v] of hits) if (now - v[v.length - 1] > WINDOW) hits.delete(k);
+  if (hits.size > 5000) {
+    for (const [k, v] of hits) if (now - v[v.length - 1] > WINDOW) hits.delete(k);
+    while (hits.size > 5000) {
+      const oldest = hits.keys().next().value;
+      if (oldest === undefined) break;
+      hits.delete(oldest);
+    }
+  }
   return list.length > LIMIT;
 }
 
@@ -23,14 +31,32 @@ async function verifyTurnstile(token: string, ip: string) {
   const secret = process.env.TURNSTILE_SECRET_KEY;
   if (!secret) return true;
   if (!token) return false;
-  const body = new URLSearchParams({ secret, response: token, remoteip: ip });
-  const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body });
-  const data = (await r.json().catch(() => ({}))) as { success?: boolean };
-  return !!data.success;
+  try {
+    const body = new URLSearchParams({ secret, response: token, remoteip: ip });
+    const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+      method: 'POST',
+      body,
+      signal: AbortSignal.timeout(5000)
+    });
+    if (!r.ok) return false;
+    const data = (await r.json().catch(() => ({}))) as { success?: boolean };
+    return !!data.success;
+  } catch {
+    return false;
+  }
 }
 
 export async function POST(req: Request) {
-  const ip = (req.headers.get('fly-client-ip') || req.headers.get('x-forwarded-for') || '').split(',')[0].trim() || 'unknown';
+  const ct = req.headers.get('content-type') || '';
+  if (!ct.toLowerCase().includes('application/json')) {
+    return NextResponse.json({ ok: false, error: 'Unsupported media type' }, { status: 415 });
+  }
+  const len = Number(req.headers.get('content-length') || 0);
+  if (Number.isFinite(len) && len > 32_768) {
+    return NextResponse.json({ ok: false, error: 'Payload too large' }, { status: 413 });
+  }
+
+  const ip = req.headers.get('fly-client-ip')?.trim() || (req.headers.get('x-forwarded-for') || '').split(',')[0].trim() || 'unknown';
   if (limited(ip)) return NextResponse.json({ ok: false, error: 'Too many requests. Please try again later.' }, { status: 429 });
 
   let b: Record<string, unknown>;
@@ -65,7 +91,7 @@ export async function POST(req: Request) {
 
   const hook = process.env.BITRIX24_WEBHOOK_URL;
   if (!hook) {
-    console.error('[lead] BITRIX24_WEBHOOK_URL is not set. Lead not saved:', { name, phone, email, interest });
+    console.error('[lead] BITRIX24_WEBHOOK_URL is not set. Lead not saved:', { type, interest });
     return NextResponse.json({ ok: false, error: 'Form is not connected yet' }, { status: 503 });
   }
 
@@ -85,7 +111,7 @@ export async function POST(req: Request) {
     COMPANY_TITLE: company,
     PHONE: [{ VALUE: phone, VALUE_TYPE: 'WORK' }],
     EMAIL: [{ VALUE: email, VALUE_TYPE: 'WORK' }],
-    COMMENTS: comments.replace(/</g, '&lt;').replace(/\n/g, '<br>'),
+    COMMENTS: comments.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\n/g, '<br>'),
     SOURCE_ID: 'WEB',
     SOURCE_DESCRIPTION: `ausumnlabs.in ${page || ''}`.trim(),
     UTM_SOURCE: str(utm.utm_source, 120),
