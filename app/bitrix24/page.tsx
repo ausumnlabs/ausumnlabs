@@ -1,8 +1,10 @@
 import Link from 'next/link';
-import { CtaBand, JsonLd, Screen } from '@/components/ui';
+import { CtaBand, JsonLd } from '@/components/ui';
 import { Icon, type IconName } from '@/components/Icon';
-import { PlatformExplorer } from '@/components/interactive';
+import { Dashboard } from '@/components/IndustryMotion';
+import { PipelineDemo, PlatformExplorer } from '@/components/interactive';
 import { BITRIX24 } from '@/lib/content';
+import { EXTRA_DASHBOARDS, INDUSTRY_MODULES } from '@/lib/module-boards';
 import { breadcrumbLd, pageMeta, serviceLd } from '@/lib/seo';
 import { B24Hero, B24Nav, WhyPartner } from './shared';
 
@@ -28,6 +30,7 @@ const TOOL_ICON: Record<string, IconName> = {
 };
 
 export default function Bitrix24Page() {
+  const biDash = INDUSTRY_MODULES.find((m) => m.key === 'it')?.dash || EXTRA_DASHBOARDS['professional-services'];
   return (
     <>
       <JsonLd data={[breadcrumbLd([['Bitrix24', '/bitrix24']]), serviceLd({ name: 'Bitrix24 implementation and support', serviceType: 'Bitrix24 partner services', description, path: '/bitrix24' })]} />
@@ -75,11 +78,14 @@ export default function Bitrix24Page() {
               </ul>
               <div><Link className="btn primary" href="/contact">See it live in a demo</Link></div>
             </div>
-            <Screen src="/screens/broker-overview.webp" w={1600} h={1522} alt="Bitrix24 CRM pipelines and overview dashboard" caption="Live Bitrix24 workspace: pipelines, KPIs and daily activity in one view." />
+            <div className="shot-frame mod-frame">
+              <div className="shot-bar" aria-hidden="true"><i /><i /><i /><span>ausumnlabs.bitrix24.in · BI &amp; Operations</span></div>
+              <Dashboard m={{ name: 'Bitrix24 CRM & BI' }} d={biDash} />
+            </div>
           </div>
           <div className="shot-row flip">
             <div className="shot-text">
-              <p className="eyebrow" style={{ margin: 0 }}>Automation & AI</p>
+              <p className="eyebrow" style={{ margin: 0 }}>Automation &amp; AI</p>
               <h2 className="d2">Rules that follow up <span className="serif" style={{ color: 'var(--ember-ink)' }}>for your team.</span></h2>
               <p className="lead">Assign leads in seconds, trigger 15-minute callback tasks, send WhatsApp reminders and alert managers automatically.</p>
               <ul className="check">
@@ -89,7 +95,7 @@ export default function Bitrix24Page() {
               </ul>
               <div><Link className="btn primary" href="/ai">Explore Bitrix24 AI</Link></div>
             </div>
-            <Screen src="/screens/builder-automation.webp" w={1600} h={839} alt="Bitrix24 CRM automation rules across pipeline stages" caption="Bitrix24 automation rules: automatic tasks, alerts and status updates on every stage." />
+            <PipelineDemo />
           </div>
         </div>
       </section>

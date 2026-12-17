@@ -179,7 +179,7 @@ export function ScrollStory({ steps, title, lead, eyebrow, cta, contactHref }: {
 }
 
 /* Industry modules built in Bitrix24, revealed one industry per scroll step. */
-function Dashboard({ m, d }: { m: IndustryModule; d: Dash }) {
+export function Dashboard({ m, d }: { m: { name: string }; d: Dash }) {
   const cells = d.grid.groups.flatMap((g) => g.rows.flatMap(([, p]) => [...p]));
   const first = cells.filter((c) => c === '0').length;
   const max = Math.max(...d.pipe.rows.map(([, n]) => n));
@@ -229,7 +229,7 @@ function Dashboard({ m, d }: { m: IndustryModule; d: Dash }) {
   );
 }
 
-function ModuleFrame({ m }: { m: IndustryModule }) {
+export function ModuleFrame({ m }: { m: IndustryModule }) {
   return (
     <div className="shot-frame mod-frame">
       <div className="shot-bar" aria-hidden="true"><i /><i /><i /><span>ausumnlabs.bitrix24.in · {m.name}</span></div>

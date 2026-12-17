@@ -115,3 +115,104 @@ export const INDUSTRY_MODULES: IndustryModule[] = [
       pipe: { title: 'Site projects', rows: [['Mobilisation', 1], ['Foundation', 1], ['Structure', 1], ['Finishing', 1]] },
       side: { title: 'Billing', stats: [['₹2.4 Cr', 'RA bills certified'], ['₹1.8 Cr', 'Pending approval'], ['₹45 L', 'Retention held']] } } }
 ];
+
+export const EXTRA_DASHBOARDS: Record<string, Dash> = {
+  'professional-services': {
+    hello: 'Good morning — firm at a glance', sub: '12 active clients · 4 proposals out · 2 filings due', tag: 'Ausumn Advisory (Demo)',
+    kpis: [['12', 'Active retainers'], ['₹18.4 L', 'Monthly billing'], ['4', 'Proposals sent'], ['94%', 'On-time filings'], ['3', 'Renewals due']],
+    grid: {
+      title: 'Team utilisation — this week',
+      legend: [['Billable', G], ['Review', B], ['Client call', O], ['Free', S], ['Leave', R]],
+      groups: [
+        { name: 'Advisory & Audit', cols: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'], rows: [['R. Iyer', '00102'], ['Meera', '00010'], ['Arjun', '01003']] },
+        { name: 'Tax & Compliance', cols: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'], rows: [['Priya', '00001'], ['Karan', '02000'], ['Neha', '00400']] }
+      ]
+    },
+    pipe: { title: 'Client proposals', rows: [['Enquiry', 2], ['Discovery', 2], ['Proposal Sent', 3], ['E-Sign', 1], ['Onboarded', 2]] },
+    side: { title: 'Billing & hours', stats: [['142 h', 'Billable this week'], ['₹4.2 L', 'Invoices due'], ['100%', 'KYC verified']] }
+  },
+  legal: {
+    hello: 'Good morning — chambers at a glance', sub: '18 active matters · 3 hearings this week · 2 filings due', tag: 'Ausumn Legal (Demo)',
+    kpis: [['18', 'Active matters'], ['3', 'Hearings this week'], ['2', 'Filings due'], ['₹14.5 L', 'Retainers active'], ['0', 'Missed deadlines']],
+    grid: {
+      title: 'Hearing & filing calendar',
+      legend: [['Filed', G], ['Hearing', B], ['Drafting', Y], ['Open', S], ['Urgent', R]],
+      groups: [
+        { name: 'Commercial & Corporate', cols: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'], rows: [['MAT-401', '22133'], ['MAT-409', '03433'], ['MAT-412', '20333']] },
+        { name: 'IP & RERA', cols: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'], rows: [['IP-118', '30323'], ['RER-22', '22033']] }
+      ]
+    },
+    pipe: { title: 'Matter stages', rows: [['Intake & KYC', 2], ['Consultation', 3], ['Drafting', 4], ['Filed', 5], ['Closed', 4]] },
+    side: { title: 'Time & retainers', stats: [['68.5 h', 'Logged this week'], ['₹3.1 L', 'Retainers billed'], ['100%', 'Conflict checked']] }
+  },
+  'call-center': {
+    hello: 'Good morning — queue at a glance', sub: '38 calls today · 14s avg wait · 96% SLA met', tag: 'Ausumn Support (Demo)',
+    kpis: [['38', 'Calls & chats today'], ['14 s', 'Avg wait time'], ['96%', 'SLA met'], ['4.8 / 5', 'CSAT score'], ['2', 'Callbacks due']],
+    grid: {
+      title: 'Agent status — live shift',
+      legend: [['On call', G], ['WhatsApp', B], ['Available', O], ['Break', S], ['Missed SLA', R]],
+      groups: [
+        { name: 'Inbound Desk', cols: ['9:00', '10:00', '11:00', '12:00', '1:00'], rows: [['Rohan', '00102'], ['Sana', '10010'], ['Vikram', '02001']] },
+        { name: 'Escalations', cols: ['9:00', '10:00', '11:00', '12:00', '1:00'], rows: [['Ananya', '11020'], ['Kabir', '01100']] }
+      ]
+    },
+    pipe: { title: 'Support tickets', rows: [['New', 3], ['Assigned', 4], ['In Progress', 5], ['Awaiting Reply', 2], ['Resolved', 14]] },
+    side: { title: 'CoPilot QA', stats: [['100%', 'Calls transcribed'], ['9.1 / 10', 'Avg script score'], ['0', 'Unlogged calls']] }
+  },
+  'transportation-storage': {
+    hello: 'Good morning — fleet & bays at a glance', sub: '14 active shipments · 88% bay occupancy · 3 PODs pending', tag: 'Ausumn Logistics (Demo)',
+    kpis: [['14', 'Active shipments'], ['88%', 'Warehouse used'], ['3', 'PODs pending'], ['₹24.8 L', 'Freight pipeline'], ['97%', 'On-time dispatch']],
+    grid: {
+      title: 'Warehouse bays — cold & dry',
+      legend: [['Occupied', G], ['Loading', B], ['Reserved', Y], ['Free', S], ['Maintenance', R]],
+      groups: [
+        { name: 'Cold Storage', cols: ['Bay 1', 'Bay 2', 'Bay 3', 'Bay 4'], rows: [['Zone A', '0012'], ['Zone B', '0003']] },
+        { name: 'Dry Dock', cols: ['Bay 1', 'Bay 2', 'Bay 3', 'Bay 4'], rows: [['Zone C', '0100'], ['Zone D', '0033']] }
+      ]
+    },
+    pipe: { title: 'Shipments', rows: [['RFQ', 3], ['Quoted', 4], ['Dispatched', 5], ['In Transit', 4], ['POD & Billed', 8]] },
+    side: { title: 'Dispatch & billing', stats: [['6', 'Trucks in transit'], ['3', 'Invoices to raise'], ['1.8 h', 'Avg quote time']] }
+  },
+  restaurant: {
+    hello: 'Good morning — outlets at a glance', sub: '22 table bookings tonight · 3 catering orders · 4.8★ avg', tag: 'Ausumn Dining (Demo)',
+    kpis: [['22', 'Bookings tonight'], ['3', 'Catering orders'], ['₹1.45 L', 'Event pipeline'], ['4.8 ★', 'Guest rating'], ['18', 'VIP guests']],
+    grid: {
+      title: 'Dining floor — tonight',
+      legend: [['Available', G], ['Reserved', B], ['VIP', O], ['Seated', Y], ['Waitlist', R]],
+      groups: [
+        { name: 'Main Dining', cols: ['7:00', '8:00', '9:00', '10:00'], rows: [['2-Top', '1130'], ['4-Top', '1230'], ['6-Top', '0110']] },
+        { name: 'Private & Patio', cols: ['7:00', '8:00', '9:00', '10:00'], rows: [['Patio', '1330'], ['PDR', '2220']] }
+      ]
+    },
+    pipe: { title: 'Catering & events', rows: [['Enquiry', 2], ['Menu Sent', 3], ['Tasting', 1], ['Advance Paid', 2], ['Confirmed', 3]] },
+    side: { title: 'Guest retention', stats: [['64%', 'Repeat guests'], ['12', 'Reviews this week'], ['100%', 'WhatsApp confirmed']] }
+  },
+  travel: {
+    hello: 'Good morning — trips at a glance', sub: '19 open trip enquiries · 7 visas in process · 5 departures', tag: 'Ausumn Holidays (Demo)',
+    kpis: [['19', 'Trip enquiries'], ['7', 'Visas in process'], ['5', 'Departures this week'], ['₹32.4 L', 'Bookings this month'], ['92%', 'Quote in 2 h']],
+    grid: {
+      title: 'Visa & document status',
+      legend: [['Approved', G], ['Submitted', B], ['Docs due', Y], ['Pending', S], ['Urgent', R]],
+      groups: [
+        { name: 'Dubai & GCC', cols: ['Passport', 'Photo', 'Hotel', 'Flight'], rows: [['TR-881', '0000'], ['TR-884', '0011'], ['TR-890', '0223']] },
+        { name: 'Europe & APAC', cols: ['Passport', 'Photo', 'Hotel', 'Flight'], rows: [['TR-875', '0001'], ['TR-892', '2333']] }
+      ]
+    },
+    pipe: { title: 'Itineraries', rows: [['Enquiry', 4], ['Itinerary Sent', 6], ['Revision', 3], ['Booked', 4], ['Docs Ready', 5]] },
+    side: { title: 'Payments & suppliers', stats: [['₹8.6 L', 'Balance due'], ['5', 'Vouchers sent'], ['100%', 'Reminders active']] }
+  },
+  'remote-work': {
+    hello: 'Good morning — team at a glance', sub: '24 checked in · 2 on leave · 14 tasks completed today', tag: 'Ausumn Remote (Demo)',
+    kpis: [['24 / 26', 'Checked in'], ['14', 'Tasks done today'], ['5', 'Video syncs'], ['0', 'Overdue approvals'], ['86%', 'Sprint velocity']],
+    grid: {
+      title: 'Team availability — today',
+      legend: [['Online', G], ['In meeting', B], ['Focus mode', O], ['Offline', S], ['On leave', R]],
+      groups: [
+        { name: 'Engineering & Ops', cols: ['10:00', '12:00', '2:00', '4:00'], rows: [['Asha', '0100'], ['Vikas', '0020'], ['Neel', '1002']] },
+        { name: 'Sales & Growth', cols: ['10:00', '12:00', '2:00', '4:00'], rows: [['Priya', '0110'], ['Rohan', '4444']] }
+      ]
+    },
+    pipe: { title: 'Sprint tasks', rows: [['Backlog', 6], ['In Progress', 8], ['In Review', 4], ['Approved', 3], ['Shipped', 14]] },
+    side: { title: 'CoPilot & Drive', stats: [['5', 'Meeting summaries'], ['24', 'Daily reports'], ['100%', 'Drive synced']] }
+  }
+};
