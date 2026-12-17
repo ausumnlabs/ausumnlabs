@@ -32,6 +32,7 @@ export const NAV: NavMenu[] = [
       { href: '/bitrix24/sites', label: 'Sites and stores', desc: 'Websites, landing pages, forms, online store' },
       { href: '/bitrix24/hr-automation', label: 'HR and automation', desc: 'People, approvals, requests, workflows' },
       { href: '/bitrix24/contact-center', label: 'Contact center', desc: 'WhatsApp, calls, chat, email in one inbox' },
+      { href: '/bitrix24/bi-builder', label: 'BI Builder', desc: 'Live dashboards and reports in one workspace' },
       { href: '/bitrix24/integrations', label: 'Integrations', desc: 'Telephony, Google, Microsoft, accounting, ERP' }
     ]
   },

@@ -87,6 +87,11 @@ export const BITRIX24: B24Cat[] = [
     flowTitle: 'From a message to a tracked lead', flow: [f('Message', 'A customer contacts you.'), f('Route', 'It reaches an available agent.'), f('Reply', 'The full history is visible.'), f('Record', 'The chat stays on the CRM record.')],
     ai: 'AI agents in Open Channels and AI speech analytics can support your service team.',
     seoTitle: 'Bitrix24 Contact Center: WhatsApp and Calls in CRM', seoDesc: 'Connect WhatsApp, telephony, live chat, Instagram and email to Bitrix24 so every conversation lands on the CRM record. Setup by Ausumn Labs.', keywords: ['Bitrix24 WhatsApp integration', 'Bitrix24 contact center', 'Bitrix24 telephony India'] },
+  { slug: 'bi-builder', label: 'BI Builder', title: 'Live dashboards from your CRM, without spreadsheets.', pitch: 'Powered by Apache Superset inside Bitrix24, BI Builder turns your leads, deals, calls and tasks into real-time executive dashboards.',
+    features: [f('Pre-built CRM dashboards', 'Track lead sources, conversion rates, revenue and sales velocity out of the box.'), f('Custom SQL & datasets', 'Combine CRM deals, smart processes, tasks and telephony data in one chart.'), f('Powered by Apache Superset', 'Enterprise-grade visualization without paying for a separate BI tool.'), f('Scheduled & role-based views', 'Give directors, branch managers and team leads the exact numbers they need.'), f('Real estate & agency KPIs', 'Monitor unsold inventory, site visits, channel partner payouts and agent SLAs.'), f('External BI connectors', 'Also connect Power BI, Looker Studio or Tableau via Bitrix24 BI connectors.')],
+    flowTitle: 'From raw CRM activity to live decisions', flow: [f('Collect', 'Calls, deals and tasks log automatically.'), f('Model', 'Join CRM and custom module datasets.'), f('Visualize', 'Build interactive charts and filters.'), f('Act', 'Spot stalled deals and top sources daily.')],
+    ai: 'Combine BI Builder dashboards with CoPilot call scoring and Vibe+ unlimited REST API for deeper reporting.',
+    seoTitle: 'Bitrix24 BI Builder: Live CRM Dashboards & Analytics', seoDesc: 'Bitrix24 BI Builder powered by Apache Superset: real-time CRM, sales, site visit and team performance dashboards set up by Ausumn Labs for India and Dubai businesses.', keywords: ['Bitrix24 BI Builder', 'Bitrix24 analytics', 'Bitrix24 dashboards', 'Apache Superset Bitrix24', 'CRM reporting India'] },
   { slug: 'integrations', label: 'Integrations', title: 'Connect the tools you already rely on.', pitch: 'Use Bitrix24 Market apps, REST API and custom work to link your telephony, messaging, accounting and business systems.',
     features: [f('WhatsApp API', 'Connect your chosen WhatsApp provider.'), f('Telephony', 'Link your calling provider or PBX.'), f('Google and Microsoft', 'Work with mail, calendars and files.'), f('Accounting and ERP', 'Sync customers, orders and invoices with systems such as Tally or SAP.'), f('Websites and portals', 'Send enquiries into CRM from your sites.'), f('Custom apps', 'Build what the Market does not offer.')],
     flowTitle: 'How we connect a system', flow: [f('Map', 'Decide what data moves and when.'), f('Build', 'Use a Market app or REST API.'), f('Test', 'Check real records end to end.'), f('Monitor', 'Keep the link healthy after launch.')],
@@ -392,6 +397,101 @@ export const GUIDES: Guide[] = [
   { slug: 'broker-crm-vs-spreadsheets-real-estate', tag: 'Real estate', date: '2026-11-28', title: 'Real estate CRM vs. spreadsheets', sum: 'Why growing property teams outgrow Excel and WhatsApp groups.', body: ['Spreadsheets work when one person handles five listings. Once a team has multiple agents, portal enquiries from 99acres or MagicBricks, and dozens of active site visits, Excel breaks down.', 'Without automatic reminders, enquiries wait hours for a callback and buyers move on. Without live inventory statuses, two agents can promise the same flat or unit.', 'A real estate setup on Bitrix24 keeps inventory by area or tower, scores matching properties for each buyer, sends site visit reminders, and generates EOI or booking documents in seconds.', 'You keep the flexibility your team needs while managers see live pipeline and inventory numbers without chasing updates.'] },
   { slug: 'migrate-zoho-hubspot-to-bitrix24', tag: 'Migration', date: '2026-12-05', title: 'Moving to Bitrix24 from Zoho, HubSpot or Excel', sum: 'A clean, step-by-step migration without losing deal history.', body: ['Switching CRMs fails when teams dump messy spreadsheets straight into the new system. Duplicates, missing phone numbers and old stages make agents stop trusting the CRM.', 'A clean migration starts with a data audit: removing dead duplicates, standardizing phone formats, and mapping old columns to Bitrix24 fields and smart processes.', 'Next, we run a test import with a small batch of records and verify links between contacts, companies, deals and notes with your team.', 'Once verified, we complete the final cutover over a weekend or low-traffic window so your team starts Monday morning with clean history.'] },
   { slug: 'bitrix24-real-estate-crm-dubai-uae', tag: 'Dubai & UAE', date: '2026-12-16', title: 'Bitrix24 Real Estate CRM for Dubai & UAE teams', sum: 'Property Finder, Bayut, Dubizzle, off-plan units, AED cost sheets and CoPilot AI in one CRM.', body: ['Dubai and UAE real estate agencies and developers deal with fast-moving off-plan launches, secondary market rentals/resale, and international buyers across time zones.', 'Our Broker, Builder and Agency CRM modules on Bitrix24 connect leads from Property Finder, Bayut, Dubizzle, Meta ads and WhatsApp into one pipeline with 15-minute SLA alerts.', 'CoPilot AI transcribes buyer calls, fills budget, community and bedroom preferences automatically, and drafts multilingual WhatsApp follow-ups so agents never miss an investor.', 'For developers and master agencies, Builder CRM tracks tower-by-floor unit availability in AED or INR, generates instant payment-plan cost sheets, and automates channel partner commissions and RERA/DLD checklists.'] }
+];
+
+export type Comparison = {
+  slug: string;
+  name: string;
+  title: string;
+  sum: string;
+  lead: string;
+  rows: Array<[string, string, string]>;
+  whenBitrix: string[];
+  faqs: Array<{ q: string; a: string }>;
+  seoTitle: string;
+  seoDesc: string;
+  keywords: string[];
+};
+
+export const COMPARISONS: Comparison[] = [
+  {
+    slug: 'bitrix24-vs-zoho',
+    name: 'Bitrix24 vs Zoho CRM',
+    title: 'Bitrix24 vs Zoho CRM: Which fits growing teams in India & Dubai?',
+    sum: 'Flat-rate annual company pricing and built-in collaboration vs. per-user CRM add-ons.',
+    lead: 'Both are popular in India and the UAE, but they price and bundle tools very differently once your team grows beyond 10–15 people.',
+    rows: [
+      ['Pricing model', 'Flat annual price per company (up to plan user limit)', 'Per-user, per-month licensing'],
+      ['Tasks, chat & video', 'Built into the same workspace', 'Separate apps (Zoho Projects, Cliq, Meeting)'],
+      ['GenAI & app builder', 'Vibe+ includes CoPilot, Vibecode & MCP', 'Zia AI varies by enterprise tier'],
+      ['On-Premise option', 'Available (Business & Enterprise editions)', 'Cloud only'],
+      ['Real estate modules', 'Ausumn Broker, Builder & Agency CRM ready', 'Requires custom build or third-party add-ons']
+    ],
+    whenBitrix: [
+      'You have 10+ staff and want predictable annual pricing instead of paying per seat',
+      'You want CRM, tasks, chat, calendars and WhatsApp/calls in one app',
+      'You are a real estate broker, builder or agency in India or Dubai needing ready inventory and site-visit workflows'
+    ],
+    faqs: [
+      { q: 'Can you migrate our data from Zoho CRM to Bitrix24?', a: 'Yes. We audit, map, clean duplicates and run a test import of contacts, deals, notes and tasks before switching over.' },
+      { q: 'Is Bitrix24 cheaper than Zoho for 50 users?', a: 'For 50 users, Bitrix24 Standard is ₹57,480/year flat for the whole company, whereas per-user CRMs multiply by 50 seats every month.' }
+    ],
+    seoTitle: 'Bitrix24 vs Zoho CRM in India & Dubai (2026 Comparison)',
+    seoDesc: 'Compare Bitrix24 vs Zoho CRM: flat-rate annual pricing vs per-user fees, built-in tasks and chat, GenAI CoPilot, On-Premise and real estate CRM.',
+    keywords: ['Bitrix24 vs Zoho', 'Bitrix24 vs Zoho CRM India', 'Zoho CRM alternative India', 'Bitrix24 migration from Zoho']
+  },
+  {
+    slug: 'bitrix24-vs-hubspot',
+    name: 'Bitrix24 vs HubSpot',
+    title: 'Bitrix24 vs HubSpot: Predictable annual pricing without seat multipliers.',
+    sum: 'All-in-one CRM, automation and project delivery vs. modular per-seat hubs.',
+    lead: 'HubSpot starts free, but paid Sales, Marketing and Service hubs scale per seat and add onboarding fees as your team grows.',
+    rows: [
+      ['Pricing model', 'Flat annual company price in INR', 'USD per-seat pricing across separate Hubs'],
+      ['Project delivery', 'Kanban, Gantt, Scrum & time tracking included', 'Requires third-party project tools'],
+      ['WhatsApp & telephony', 'Native Contact Center + local Indian/UAE providers', 'Marketplace add-ons'],
+      ['Self-hosting', 'Cloud or On-Premise with source code', 'Cloud only'],
+      ['AI & no-code apps', 'CoPilot, Automation Studio & Vibecode', 'Breeze AI tied to higher Hub tiers']
+    ],
+    whenBitrix: [
+      'You want to avoid USD per-seat price jumps as you add sales reps and managers',
+      'You need post-sales project tracking and approvals in the same system as CRM',
+      'You want local implementation and GST invoicing in India or UAE support'
+    ],
+    faqs: [
+      { q: 'Can we move deals and contacts from HubSpot to Bitrix24?', a: 'Yes. We export your HubSpot contacts, companies, deals and pipeline history, map custom properties and migrate cleanly.' },
+      { q: 'Does Bitrix24 include marketing and web forms?', a: 'Yes. CRM web forms, landing pages, email campaigns and WhatsApp/social channels are built in.' }
+    ],
+    seoTitle: 'Bitrix24 vs HubSpot: Pricing & Features Compared',
+    seoDesc: 'Compare Bitrix24 vs HubSpot for growing businesses in India and Dubai: flat annual pricing, built-in projects, WhatsApp, CoPilot AI and CRM migration.',
+    keywords: ['Bitrix24 vs HubSpot', 'HubSpot alternative India', 'Bitrix24 pricing vs HubSpot']
+  },
+  {
+    slug: 'bitrix24-vs-salesforce',
+    name: 'Bitrix24 vs Salesforce',
+    title: 'Bitrix24 vs Salesforce: Enterprise CRM without enterprise overhead.',
+    sum: 'Fast deployment, built-in collaboration and lower total cost of ownership.',
+    lead: 'Salesforce is built for large global enterprises with dedicated admins. Bitrix24 gives growing mid-market and real estate teams similar power in weeks.',
+    rows: [
+      ['Pricing model', 'Flat annual company tiers (up to 10,000 users)', 'High per-user, per-month licensing + add-ons'],
+      ['Time to go-live', 'Weeks with Ausumn Labs implementation', 'Often months with specialized consultants'],
+      ['Internal comms & tasks', 'Chat, video, drive, Kanban & Gantt built in', 'Requires Slack/separate tools'],
+      ['BI & reporting', 'BI Builder (Apache Superset) included', 'Tableau / CRM Analytics priced separately'],
+      ['On-Premise', 'Available with source code access', 'Cloud only']
+    ],
+    whenBitrix: [
+      'You want enterprise pipelines, approvals and BI dashboards without per-seat Salesforce costs',
+      'You need quick adoption across sales, site teams and management',
+      'You want one Silver Partner team for setup, integrations, web/mobile apps and support'
+    ],
+    faqs: [
+      { q: 'Can Bitrix24 handle multi-branch and 250+ user teams?', a: 'Yes. Bitrix24 Enterprise scales from 250 up to 10,000 users, and On-Premise supports custom clustering and Active Directory.' },
+      { q: 'Does Bitrix24 have custom objects and automation?', a: 'Yes. Smart Processes, Automation Studio, RPA and REST API / Vibecode let us model any business object.' }
+    ],
+    seoTitle: 'Bitrix24 vs Salesforce: Cost, Speed & Features Compared',
+    seoDesc: 'Compare Bitrix24 vs Salesforce for India and Dubai businesses: flat annual pricing, faster go-live, BI Builder, Smart Processes and On-Premise.',
+    keywords: ['Bitrix24 vs Salesforce', 'Salesforce alternative India', 'Salesforce alternative Dubai real estate']
+  }
 ];
 
 export const UPDATES = [

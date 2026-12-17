@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { AI_CAPS, BITRIX24, GUIDES, INDUSTRIES, RE_MODULES, SERVICES } from '@/lib/content';
+import { AI_CAPS, BITRIX24, COMPARISONS, GUIDES, INDUSTRIES, RE_MODULES, SERVICES } from '@/lib/content';
 import { SITE } from '@/lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -28,7 +28,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...INDUSTRIES.map((i) => u(`/industries/${i.slug}`, 0.6)),
     u('/resources', 0.6, 'weekly'),
     ...GUIDES.map((g) => ({ ...u(`/resources/guides/${g.slug}`, 0.6), lastModified: new Date(g.date) })),
-    u('/resources/comparisons', 0.5),
+    u('/resources/comparisons', 0.6),
+    ...COMPARISONS.map((c) => u(`/resources/comparisons/${c.slug}`, 0.7)),
     u('/resources/updates', 0.5, 'weekly'),
     u('/resources/faq', 0.6),
     u('/about', 0.6),
