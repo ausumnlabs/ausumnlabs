@@ -317,6 +317,144 @@ export const INDUSTRIES: Industry[] = [
   { slug: 'remote-work', label: 'Remote work', short: 'remote team', title: 'One workspace for distributed teams.', text: 'Run daily check-ins, Kanban/Scrum tasks, HD video calls, shared documents and approvals without scattered chat apps.', setup: ['Daily work-time check-in and reports', 'Kanban, Gantt and Scrum boards', 'Team chat, video calls and recordings', 'Bitrix24 Drive with access control', 'Leave, expense and asset approvals'], ai: ['CoPilot Follow-Up summarizes video meetings into action items', 'AI turns voice messages into assigned tasks', 'Vibecode remote attendance and daily standup digests'], flow: ['Check-in', 'Plan', 'Collaborate', 'Deliver', 'Report'] }
 ];
 
+export type Solution = {
+  slug: string;
+  group: 'Business size' | 'Role' | 'Need';
+  label: string;
+  title: string;
+  lead: string;
+  items: string[];
+  ai: string[];
+  planNote: string;
+  seoTitle: string;
+  seoDesc: string;
+  keywords: string[];
+};
+
+export const SOLUTIONS: Solution[] = [
+  {
+    slug: 'solo-entrepreneurs', group: 'Business size', label: 'Solo & startups',
+    title: 'Look like an established company from day one.',
+    lead: 'Capture leads from your website and WhatsApp, track deals, send invoices and manage tasks without paying per user.',
+    items: ['CRM pipelines and contact records', 'Website and landing page builder with forms', 'Invoices, estimates and payment links', 'Tasks, calendars and mobile CRM app'],
+    ai: ['CoPilot drafts follow-up emails and task checklists', 'Free or Basic annual plan (₹22,920/year) for up to 5 users'],
+    planNote: 'Start on Free (1–2 users) or Basic (₹22,920/year for 5 users).',
+    seoTitle: 'Bitrix24 for Solo Entrepreneurs & Startups in India & Dubai',
+    seoDesc: 'Bitrix24 CRM for solo founders and startups: leads, website builder, invoices, tasks and CoPilot AI on Free or Basic annual plans.',
+    keywords: ['Bitrix24 for startups', 'CRM for solo entrepreneurs India', 'free CRM startup']
+  },
+  {
+    slug: 'small-business', group: 'Business size', label: 'Small business',
+    title: 'Replace five disconnected tools with one workspace.',
+    lead: 'Unite sales pipelines, WhatsApp & calls, team chat, calendars, e-signature and project delivery for 6 to 50 staff.',
+    items: ['Unlimited leads, deals, invoices and estimates', 'WhatsApp, telephony and website live chat in one inbox', 'Team chat, video meetings and shared Drive', 'E-signature and WhatsApp marketing'],
+    ai: ['CoPilot summarizes calls and fills deal fields automatically', 'Automation Studio builds follow-up rules from plain prompts'],
+    planNote: 'Recommended: Standard (₹57,480/year for up to 50 users).',
+    seoTitle: 'Bitrix24 for Small Businesses in India & UAE',
+    seoDesc: 'All-in-one Bitrix24 CRM, tasks, chat, WhatsApp and AI for small businesses up to 50 users at flat annual pricing.',
+    keywords: ['Bitrix24 small business CRM', 'best CRM for small business India', 'Bitrix24 Standard annual price']
+  },
+  {
+    slug: 'enterprise', group: 'Business size', label: 'Enterprise',
+    title: 'Scale across branches, departments and 250–10,000+ users.',
+    lead: 'Multi-branch permissions, Active Directory, RPA automation, BI Builder dashboards, Vibe+ GenAI or self-hosted On-Premise.',
+    items: ['Unlimited branches and multi-department permissions', 'Active Directory, login history and custom branding', 'RPA workflows, BI Builder and REST API integrations', 'Cloud Enterprise (up to 10,000 users) or On-Premise with source code'],
+    ai: ['Priority AI processing with Vibe+ GenAI and MCP server', 'Vibecode internal apps and custom AI agents'],
+    planNote: 'Recommended: Enterprise (from ₹2,30,280/year) or On-Premise (from ₹2,99,990/year).',
+    seoTitle: 'Bitrix24 Enterprise & On-Premise for Large Teams (India & Dubai)',
+    seoDesc: 'Bitrix24 Enterprise and self-hosted On-Premise for 250 to 10,000+ users: multi-branch CRM, Active Directory, BI Builder, Vibe+ AI and source code access.',
+    keywords: ['Bitrix24 Enterprise India', 'Bitrix24 On-Premise Dubai', 'enterprise CRM 1000 users']
+  },
+  {
+    slug: 'marketing', group: 'Role', label: 'Marketing teams',
+    title: 'Turn every campaign click into a tracked CRM lead.',
+    lead: 'Connect Meta Lead Ads, Google Ads, landing pages, web forms and WhatsApp campaigns with full source ROI.',
+    items: ['Meta, Instagram and Google Ads lead sync', 'No-code landing pages and CRM web forms', 'Email and WhatsApp broadcast campaigns', 'Source-to-revenue ROI in BI Builder'],
+    ai: ['CoPilot writes landing page copy, emails and campaign ideas', 'AI segments repeat buyers and stalled leads automatically'],
+    planNote: 'Marketing tools start on Standard and expand with Sales Intelligence on Professional.',
+    seoTitle: 'Bitrix24 for Marketing Teams: Campaigns, Forms & ROI',
+    seoDesc: 'Bitrix24 marketing automation: Meta and Google Ads lead capture, landing pages, WhatsApp/email campaigns and Sales Intelligence ROI.',
+    keywords: ['Bitrix24 marketing automation', 'CRM for marketing teams India', 'Facebook Lead Ads Bitrix24']
+  },
+  {
+    slug: 'hr', group: 'Role', label: 'HR & operations',
+    title: 'Run people, requests and approvals without paper.',
+    lead: 'Company structure, employee profiles, daily work-time check-ins, leave/expense approvals and internal knowledge base.',
+    items: ['Visual company structure and role permissions', 'Leave, purchase and expense approval workflows (RPA)', 'Work-time check-ins, work reports and KPIs', 'Internal company wiki and announcements'],
+    ai: ['AI HR policy bots answer staff questions from your handbook', 'CoPilot drafts internal updates and onboarding checklists'],
+    planNote: 'HR management and RPA tools are included in Professional and Enterprise plans.',
+    seoTitle: 'Bitrix24 HR & Workflow Automation for Indian & UAE Teams',
+    seoDesc: 'Bitrix24 HR management: employee directory, attendance check-in, leave and expense approvals, RPA workflows and AI policy bots.',
+    keywords: ['Bitrix24 HR management', 'Bitrix24 RPA approvals', 'HRMS CRM India']
+  },
+  {
+    slug: 'project-management', group: 'Role', label: 'Project managers',
+    title: 'Deliver every project on time and within hours.',
+    lead: 'Plan work in Kanban, Gantt or Scrum, balance team workload, track time and link projects straight to won CRM deals.',
+    items: ['Kanban boards, Gantt charts and Scrum sprints', 'Subtasks, dependencies and recurring templates', 'Time tracking, workload limits and KPI reports', 'External client workgroups with clear permissions'],
+    ai: ['CoPilot creates task descriptions and checklists from calls', 'Voice messages turn into assigned tasks automatically'],
+    planNote: 'Tasks, Kanban and Gantt are available across all plans, with unlimited projects on Standard+.',
+    seoTitle: 'Bitrix24 Project Management: Kanban, Gantt & Scrum',
+    seoDesc: 'Bitrix24 project management setup by Ausumn Labs: Kanban, Gantt, Scrum, time tracking, client workgroups and CoPilot AI.',
+    keywords: ['Bitrix24 project management', 'Kanban Gantt Scrum CRM', 'Bitrix24 tasks setup']
+  },
+  {
+    slug: 'customer-service', group: 'Role', label: 'Customer service',
+    title: 'Answer WhatsApp, calls, chat and email from one desk.',
+    lead: 'Every customer message lands in one Contact Center queue with recordings, SLA timers and full CRM history.',
+    items: ['WhatsApp, Instagram, live chat, email and telephony inbox', 'Automatic queue routing and missed-call callback tasks', 'Service ticket pipelines and SLA escalation alerts', 'CSAT feedback requests after resolution'],
+    ai: ['AI agents handle routine FAQs before escalating to staff', 'CoPilot transcribes calls and scores support quality'],
+    planNote: 'Contact Center is included from Basic; call tracking and advanced automation start on Professional.',
+    seoTitle: 'Bitrix24 Customer Service & Omnichannel Contact Center',
+    seoDesc: 'Bitrix24 Contact Center setup: WhatsApp, telephony, live chat, email, SLA tickets and AI support agents in one workspace.',
+    keywords: ['Bitrix24 customer service', 'Bitrix24 contact center India', 'WhatsApp support CRM']
+  },
+  {
+    slug: 'productivity', group: 'Need', label: 'Productivity',
+    title: 'Less manual chasing, more closed work.',
+    lead: 'Replace manual spreadsheet updates, forgotten follow-ups and status meetings with automated rules and checklists.',
+    items: ['15-minute lead callback tasks and manager escalations', 'Automated stage triggers and document generation', 'Unified calendar slots and meeting reminders', 'Live dashboards without manual Excel exports'],
+    ai: ['Automation Studio turns plain descriptions into live workflows', 'CoPilot summarizes long feeds, chats and calls in seconds'],
+    planNote: 'Sales and workflow automation scale on Professional, Enterprise and Vibe+.',
+    seoTitle: 'Business Productivity with Bitrix24 Automation & AI',
+    seoDesc: 'Eliminate manual follow-ups and spreadsheets with Bitrix24 automation rules, Automation Studio and CoPilot AI.',
+    keywords: ['Bitrix24 productivity', 'sales automation CRM India', 'Bitrix24 Automation Studio']
+  },
+  {
+    slug: 'communication', group: 'Need', label: 'Communication',
+    title: 'Keep team chat, video calls and files next to the work.',
+    lead: 'Stop losing decisions across personal WhatsApp groups — keep chats, HD meetings, Drive files and tasks connected.',
+    items: ['Team chat channels, threads and company feed', 'HD video meetings with screen sharing and recording', 'Online document co-editing and Bitrix24 Drive', 'External workgroups for clients and vendors'],
+    ai: ['CoPilot Follow-Up delivers meeting transcripts and action items', 'AI drafts clear replies and announcements inside chat'],
+    planNote: 'Chat, video calls and Drive are included in every Bitrix24 plan.',
+    seoTitle: 'Bitrix24 Team Communication: Chat, Video & Drive',
+    seoDesc: 'Unify team chat, HD video meetings, shared calendars and Bitrix24 Drive with CoPilot meeting follow-ups.',
+    keywords: ['Bitrix24 team chat', 'Bitrix24 video calls', 'internal communication software India']
+  },
+  {
+    slug: 'leadership', group: 'Need', label: 'Management & leadership',
+    title: 'See pipeline, team activity and revenue live.',
+    lead: 'Give founders and directors real-time visibility across branches, agents and projects without waiting for weekly reports.',
+    items: ['BI Builder executive dashboards (Apache Superset)', 'Conversion, response-time and source ROI tracking', 'Supervisor view of overdue tasks and stalled deals', 'Role-based access across branches and teams'],
+    ai: ['CoPilot call scoring and sentiment summaries', 'Vibecode custom morning digest apps for leadership'],
+    planNote: 'BI Builder and advanced supervisor analytics are built into Bitrix24.',
+    seoTitle: 'Bitrix24 for Management & Leadership: Live BI Dashboards',
+    seoDesc: 'Give directors and managers live visibility into sales pipelines, team KPIs and revenue with Bitrix24 BI Builder.',
+    keywords: ['Bitrix24 BI dashboards', 'CRM for business owners India', 'sales analytics Bitrix24']
+  },
+  {
+    slug: 'mobile-workforce', group: 'Need', label: 'Mobility & field teams',
+    title: 'Run CRM, calls and site visits from any phone.',
+    lead: 'Built for field sales, real estate site visits, technicians and remote staff on iOS and Android.',
+    items: ['Bitrix24 Mobile CRM for leads, deals, calls and WhatsApp', 'Site visit check-ins, photo uploads and instant notes', 'Mobile approvals for quotes, leave and expenses', 'Ausumn FieldTrack add-on for live GPS attendance'],
+    ai: ['Turn voice notes from site visits into structured CRM tasks', 'One-tap WhatsApp confirmations and location shares'],
+    planNote: 'iOS and Android apps are included with every Bitrix24 plan.',
+    seoTitle: 'Bitrix24 Mobile CRM & Field Workforce App (India & Dubai)',
+    seoDesc: 'Manage leads, site visits, calls, WhatsApp and GPS attendance from mobile with Bitrix24 Mobile CRM and Ausumn FieldTrack.',
+    keywords: ['Bitrix24 mobile CRM', 'field sales CRM app India', 'Ausumn FieldTrack']
+  }
+];
+
 export const SOLUTION_SIZES = [
   { tag: '1–5 users', title: 'Solo & Startups', text: 'Capture website and WhatsApp leads, track deals, send invoices and manage tasks from day one.', plan: 'Free or Basic (₹22,920/year)', href: '/plans' },
   { tag: '6–50 users', title: 'Small & Growing Teams', text: 'Unite sales, team chat, calendars, e-signature and WhatsApp marketing in one flat-rate workspace.', plan: 'Standard (₹57,480/year)', href: '/plans' },

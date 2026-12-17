@@ -34,6 +34,8 @@ export const NAV: NavMenu[] = [
       { href: '/bitrix24/hr-automation', label: 'HR and automation', desc: 'People, approvals, requests, workflows' },
       { href: '/bitrix24/contact-center', label: 'Contact center', desc: 'WhatsApp, calls, chat, email in one inbox' },
       { href: '/bitrix24/bi-builder', label: 'BI Builder', desc: 'Live dashboards and reports in one workspace' },
+      { href: '/bitrix24/apps', label: 'Apps & Market', desc: 'Desktop, mobile and 850+ Market integrations' },
+      { href: '/bitrix24/security', label: 'Security', desc: 'SOC 2, ISO 27001, 2FA, permissions & On-Premise' },
       { href: '/bitrix24/integrations', label: 'Integrations', desc: 'Telephony, Google, Microsoft, accounting, ERP' }
     ]
   },
@@ -88,6 +90,7 @@ export const NAV: NavMenu[] = [
   {
     id: 'industries', label: 'Industries', href: '/industries',
     items: [
+      { href: '/solutions', label: 'By size, role & need', desc: 'Startups, SMBs, Enterprise, HR, Marketing & more' },
       { href: '/industries/manufacturing', label: 'Manufacturing', desc: 'Dealers, orders, service visits' },
       { href: '/industries/construction', label: 'Construction', desc: 'Sites, contractors, approvals' },
       { href: '/industries/healthcare', label: 'Healthcare', desc: 'Patient enquiries, appointments, follow-ups' },

@@ -16,7 +16,12 @@ export function B24Hero({
 }
 
 export function B24Nav({ current }: { current: string }) {
-  const items = [{ href: '/bitrix24', label: 'Overview' }].concat(BITRIX24.map((c) => ({ href: `/bitrix24/${c.slug}`, label: c.label })));
+  const items = [{ href: '/bitrix24', label: 'Overview' }]
+    .concat(BITRIX24.map((c) => ({ href: `/bitrix24/${c.slug}`, label: c.label })))
+    .concat([
+      { href: '/bitrix24/apps', label: 'Apps & Market' },
+      { href: '/bitrix24/security', label: 'Security' }
+    ]);
   return <SubNav label="Bitrix24 categories" items={items} current={current} />;
 }
 

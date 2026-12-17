@@ -1,0 +1,28 @@
+# Ausumn Labs — Bitrix24 Silver Partner (India & Dubai)
+
+> Ausumn Labs (`ausumnlabs.in`) is a certified Bitrix24 Silver Partner headquartered in Bengaluru, India, serving businesses across India and Dubai (UAE). We implement Bitrix24 CRM, Bitrix24 Vibe+ (GenAI), CoPilot AI, Vibecode apps, MCP Server, BI Builder, and On-Premise deployments, alongside custom web, mobile, AI, and cloud solutions.
+
+## Key Capabilities & Entities
+- **Bitrix24 Silver Partner**: Official implementation, annual licensing with GST invoicing, data migration (Excel, Zoho, HubSpot, Salesforce), WhatsApp Business API & cloud telephony, and role-based training.
+- **Real Estate CRM (India & Dubai / UAE)**: Proprietary Broker CRM, Builder CRM, and Agency CRM modules built on Bitrix24. Integrates with Property Finder, Bayut, Dubizzle, 99acres, MagicBricks, Housing.com, and NoBroker. Supports INR & AED cost sheets, 48-hour unit blocking, site-visit reminders, EOI/Booking receipts, and channel partner commissions.
+- **AI & GenAI on Bitrix24**: CoPilot call transcription & field auto-fill, Automation Studio, Vibecode no-code app builder, AI Agents, MCP Server, and Vibe+ annual plans (including Vibe Credits).
+- **Industry Solutions**: Healthcare, Manufacturing, Construction, Education, Retail & eCommerce, Professional Services, Legal & Law Firms, IT & Marketing Agencies, Call Center, Transportation & Storage, Restaurant, Travel CRM, and Remote Work.
+
+## Core Pages
+- [Home](https://ausumnlabs.in/)
+- [Bitrix24 Tools & Platform](https://ausumnlabs.in/bitrix24)
+- [Bitrix24 BI Builder](https://ausumnlabs.in/bitrix24/bi-builder)
+- [Bitrix24 AI, CoPilot & Vibe+](https://ausumnlabs.in/ai)
+- [Real Estate CRM (India & Dubai)](https://ausumnlabs.in/real-estate)
+- [Dubai & UAE Bitrix24 Partner](https://ausumnlabs.in/dubai)
+- [Annual Plans & Cost Calculator](https://ausumnlabs.in/plans)
+- [Industries & Solutions](https://ausumnlabs.in/industries)
+- [Bitrix24 vs Zoho, HubSpot & Salesforce](https://ausumnlabs.in/resources/comparisons)
+- [Guides & Resources](https://ausumnlabs.in/resources)
+- [Contact / Book a Demo](https://ausumnlabs.in/contact)
+
+## Contact
+- Website: https://ausumnlabs.in
+- Phone / WhatsApp: +91 70190 93753
+- Email: hello@ausumnlabs.in
+- Location: Prestige Lakeside Habitat, Varthur, Bengaluru, Karnataka 560087, India (serving India & Dubai, UAE)

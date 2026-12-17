@@ -1,0 +1,31 @@
+# Ausumn Labs — Full Knowledge Index for AI & Search Engines
+
+Ausumn Labs (legal entity: Ausumn Online Services Pvt Ltd) is a certified **Bitrix24 Silver Partner** based in Bengaluru, India, delivering Bitrix24 CRM implementations, AI automation, custom web & mobile apps, and real estate CRM modules for clients across **India** and **Dubai (UAE)**.
+
+## Why Businesses Choose Ausumn Labs for Bitrix24
+1. **Flat-rate Annual Pricing**: Bitrix24 charges one annual price per company (not per user), saving growing teams significantly compared to Zoho CRM, HubSpot, or Salesforce.
+   - Basic (5 users): ₹22,920/year
+   - Standard (50 users): ₹57,480/year
+   - Professional (100 users): ₹1,15,080/year
+   - Enterprise (250–10,000 users): from ₹2,30,280/year
+   - On-Premise Business / Enterprise: from ₹2,99,990/year
+   - Vibe+ (GenAI) annual plans & Vibe Credits: up to 40% launch offer (Dec 14 – Mar 10), quoted in INR with GST invoicing.
+2. **Real Estate CRM Modules (India & Dubai)**:
+   - **Broker CRM** (`/real-estate/brokers`): Inventory by city/zone/area, smart 100-point property matching, 15-minute enquiry SLA alerts, one-tap WhatsApp sharing, site-visit reminders, EOI & Token Receipt PDFs, and 10.5-month lease renewal reminders.
+   - **Builder CRM** (`/real-estate/builders`): Tower × floor live unit grid, 48-hour unit blocking, instant INR/AED cost sheets (base rate, floor rise, PLC, GST/stamp duty), Booking Form & Receipt generation, and channel partner commission tracking.
+   - **Agency CRM** (`/real-estate/agencies`): Multi-agent lead routing, shared inventory, branch permissions, and manager dashboards.
+   - **Dubai & UAE** (`/dubai`): Property Finder, Bayut, Dubizzle integration, AED payment plans, off-plan & secondary pipelines, RERA/DLD checklists, and CoPilot AI call summaries.
+3. **Bitrix24 AI & BI Stack**:
+   - **CoPilot** (`/ai/copilot`): Call transcription, CRM field auto-fill, task checklists, meeting follow-ups.
+   - **Automation Studio** (`/ai/automation-studio`): Natural-language workflow builder.
+   - **Vibecode** (`/ai/vibecode`): Prompt-to-app builder hosted inside Bitrix24.
+   - **MCP Server** (`/ai/mcp`): Securely connect Claude, ChatGPT, and external AI tools to Bitrix24.
+   - **BI Builder** (`/bitrix24/bi-builder`): Apache Superset-powered live CRM & operations dashboards.
+4. **All Industry Implementations** (`/industries`):
+   Healthcare, Manufacturing, Construction, Education, Retail & eCommerce, Professional Service Firms, Legal & Law Firms, IT & Marketing Agencies, Call Center, Transportation & Storage, Restaurant, Travel CRM, and Remote Work.
+5. **Solutions by Business Size, Role & Need** (`/solutions/*`):
+   Solo & Startups, Small Business, Enterprise, Marketing, HR, Project Management, Customer Service, Productivity, Communication, Leadership, and Mobile Workforce.
+6. **CRM Comparisons** (`/resources/comparisons/*`):
+   - Bitrix24 vs Zoho CRM (`/resources/comparisons/bitrix24-vs-zoho`)
+   - Bitrix24 vs HubSpot (`/resources/comparisons/bitrix24-vs-hubspot`)
+   - Bitrix24 vs Salesforce (`/resources/comparisons/bitrix24-vs-salesforce`)

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { AI_CAPS, BITRIX24, COMPARISONS, GUIDES, INDUSTRIES, RE_MODULES, SERVICES } from '@/lib/content';
+import { AI_CAPS, BITRIX24, COMPARISONS, GUIDES, INDUSTRIES, RE_MODULES, SERVICES, SOLUTIONS } from '@/lib/content';
 import { SITE } from '@/lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -14,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     u('/', 1, 'weekly'),
     u('/bitrix24', 0.9),
     ...BITRIX24.map((c) => u(`/bitrix24/${c.slug}`, c.slug === 'crm' ? 0.9 : 0.7)),
+    u('/bitrix24/apps', 0.7),
+    u('/bitrix24/security', 0.7),
     u('/ai', 0.8),
     ...AI_CAPS.map((c) => u(`/ai/${c.slug}`, 0.6)),
     u('/real-estate', 0.9),
@@ -25,8 +27,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     u('/plans/finder', 0.5),
     u('/services', 0.8),
     ...SERVICES.map((s) => u(`/services/${s.slug}`, s.group === 'build' || s.slug === 'bitrix24-implementation' ? 0.9 : 0.7)),
-    u('/industries', 0.6),
+    u('/industries', 0.7),
     ...INDUSTRIES.map((i) => u(`/industries/${i.slug}`, 0.6)),
+    u('/solutions', 0.7),
+    ...SOLUTIONS.map((s) => u(`/solutions/${s.slug}`, 0.6)),
     u('/resources', 0.6, 'weekly'),
     ...GUIDES.map((g) => ({ ...u(`/resources/guides/${g.slug}`, 0.6), lastModified: new Date(g.date) })),
     u('/resources/comparisons', 0.6),

@@ -117,6 +117,16 @@ export function orgLd() {
         { '@type': 'City', name: 'Dubai' },
         { '@type': 'Country', name: 'United Arab Emirates' }
       ],
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        name: 'Bitrix24 Implementation, Real Estate CRM & IT Services',
+        itemListElement: [
+          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Bitrix24 CRM Implementation & AI Setup' } },
+          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Real Estate Broker, Builder & Agency CRM (India & Dubai)' } },
+          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Bitrix24 Vibe+ GenAI, CoPilot & Vibecode Apps' } },
+          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Custom Web, Mobile App & Cloud Solutions' } }
+        ]
+      },
       priceRange: '₹₹'
     },
     {

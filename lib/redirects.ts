@@ -18,7 +18,6 @@ const map: Array<[string, string]> = [
   ['/sureforms_form-sitemap.xml', '/sitemap.xml'],
   ['/bitrix-24', '/bitrix24'],
   ['/tech', '/services/web-development'],
-  ['/solutions', '/services'],
   ['/process', '/services/bitrix24-implementation'],
   ['/projects', '/services'],
   ['/testimonials', '/about'],

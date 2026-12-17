@@ -29,7 +29,14 @@ export const metadata: Metadata = {
   publisher: SITE.legalName,
   formatDetection: { telephone: false },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
-  verification: process.env.NEXT_PUBLIC_GSC_VERIFICATION ? { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION } : undefined};
+  verification: process.env.NEXT_PUBLIC_GSC_VERIFICATION ? { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION } : undefined,
+  other: {
+    'geo.region': 'IN-KA',
+    'geo.placename': 'Bengaluru',
+    'geo.position': '12.9352;77.7438',
+    ICBM: '12.9352, 77.7438'
+  }
+};
 
 export const viewport: Viewport = { themeColor: '#F5F4E9', width: 'device-width', initialScale: 1 };
 
