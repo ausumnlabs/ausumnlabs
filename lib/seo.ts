@@ -65,7 +65,9 @@ export function serviceLd(opts: { name: string; description: string; path: strin
     provider: { '@id': `${SITE.url}/#organization` },
     areaServed: [
       { '@type': 'City', name: 'Bengaluru' },
-      { '@type': 'Country', name: 'India' }
+      { '@type': 'Country', name: 'India' },
+      { '@type': 'City', name: 'Dubai' },
+      { '@type': 'Country', name: 'United Arab Emirates' }
     ]
   };
 }
@@ -85,7 +87,8 @@ export function orgLd() {
       slogan: 'Complete IT Solutions',
       description: SITE.description,
       knowsAbout: [
-        'Bitrix24', 'Bitrix24 CRM', 'CRM implementation', 'Real estate CRM', 'Business process automation',
+        'Bitrix24', 'Bitrix24 CRM', 'Bitrix24 Vibe+', 'Bitrix24 CoPilot AI', 'Bitrix24 Vibecode', 'CRM implementation',
+        'Real estate CRM', 'Real estate CRM Dubai', 'Property Finder CRM', 'Bayut CRM', 'Business process automation',
         'Custom web development', 'Mobile app development', 'Artificial intelligence', 'Data analytics', 'Cloud computing', 'IT consulting'
       ],
       contactPoint: [{ '@type': 'ContactPoint', telephone: SITE.phone, email: SITE.email, contactType: 'sales', areaServed: 'IN', availableLanguage: ['en', 'hi'] }]
@@ -108,7 +111,12 @@ export function orgLd() {
         postalCode: SITE.address.postal,
         addressCountry: SITE.address.country
       },
-      areaServed: [{ '@type': 'City', name: 'Bengaluru' }, { '@type': 'Country', name: 'India' }],
+      areaServed: [
+        { '@type': 'City', name: 'Bengaluru' },
+        { '@type': 'Country', name: 'India' },
+        { '@type': 'City', name: 'Dubai' },
+        { '@type': 'Country', name: 'United Arab Emirates' }
+      ],
       priceRange: '₹₹'
     },
     {

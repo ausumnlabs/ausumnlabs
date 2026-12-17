@@ -2,9 +2,9 @@ export const SITE = {
   name: 'Ausumn Labs',
   legalName: 'Ausumn Online Services Pvt Ltd',
   url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://ausumnlabs.in').replace(/\/$/, ''),
-  tagline: 'Bitrix24 Silver Partner and complete IT solutions, Bengaluru',
+  tagline: 'Bitrix24 Silver Partner for India and Dubai — AI CRM, Real Estate & IT Solutions',
   description:
-    'Ausumn Labs is a Bitrix24 Silver Partner in Bengaluru. We implement Bitrix24 CRM and AI, build custom websites and mobile apps, and deliver complete IT solutions for growing Indian businesses, with a deep focus on real estate.',
+    'Ausumn Labs is a certified Bitrix24 Silver Partner serving India and Dubai (UAE). We implement Bitrix24 CRM, Vibe+ GenAI, CoPilot and Vibecode, build custom websites and mobile apps, and deliver specialized Real Estate CRM for brokers, builders and agencies.',
   phone: '+91 70190 93753',
   phoneHref: 'tel:+917019093753',
   email: 'ausumnlabs@gmail.com',

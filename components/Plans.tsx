@@ -42,7 +42,7 @@ export function PlanCards() {
       </div>
       {vibe && (
         <p className="notice">
-          Vibe+ is Bitrix24’s GenAI plan family (CoPilot, Vibecode app builder, AI agents and MCP). Heavy AI agent or external model (BYOK) workloads can also add <b>Vibe Credits</b>. Ask us for your annual India quote with GST invoicing.
+          <b>Vibe+ Launch Offer (Dec 14 – Mar 10): up to 40% off Cloud Vibe+ annual plans.</b> Vibe+ is Bitrix24’s GenAI plan family (CoPilot, Vibecode app builder, AI agents and MCP). Heavy AI agent or external model (BYOK) workloads can also add <b>Vibe Credits</b>. Ask us for your annual quote.
         </p>
       )}
       <div className="plans-g">

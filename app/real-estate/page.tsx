@@ -7,14 +7,18 @@ import { RE_MODULES } from '@/lib/content';
 import { breadcrumbLd, faqLd, pageMeta, serviceLd } from '@/lib/seo';
 import { ReNav, WhyUs } from './shared';
 
-const description = 'Real estate CRM on Bitrix24 for India, built by Ausumn Labs: Broker CRM for rentals and resale, Builder CRM for projects and units, and Agency CRM for multi-agent teams.';
+const description = 'Real estate CRM on Bitrix24 for India and Dubai (UAE), built by Ausumn Labs: Broker CRM for rentals and resale, Builder CRM for projects and units, and Agency CRM with CoPilot AI and Property Finder, Bayut, Dubizzle, 99acres and MagicBricks lead capture.';
 
 export const metadata = pageMeta({
-  title: 'Real Estate CRM on Bitrix24 for Brokers, Builders and Agencies',
-  ogTitle: 'Real estate CRM, built for how property is sold in India.',
+  title: 'Real Estate CRM on Bitrix24 for India & Dubai Brokers and Builders',
+  ogTitle: 'Real estate CRM, built for how property is sold in India and Dubai.',
   description,
   path: '/real-estate',
-  keywords: ['real estate CRM India', 'real estate CRM Bengaluru', 'Bitrix24 real estate', 'CRM for real estate brokers', 'builder CRM India', 'property CRM']
+  keywords: [
+    'real estate CRM India', 'real estate CRM Dubai', 'real estate CRM UAE', 'real estate CRM Bengaluru',
+    'Property Finder Bitrix24', 'Bayut Bitrix24 CRM', 'Dubizzle CRM',
+    'Bitrix24 real estate', 'CRM for real estate brokers', 'builder CRM India', 'property CRM'
+  ]
 });
 
 const broker = RE_MODULES.find((m) => m.slug === 'brokers')!;
@@ -40,7 +44,7 @@ export default function RealEstate() {
   return (
     <>
       <JsonLd data={[breadcrumbLd([['Real Estate', '/real-estate']]), serviceLd({ name: 'Real estate CRM on Bitrix24', serviceType: 'Real estate CRM implementation', description, path: '/real-estate' }), faqLd(FAQS)]} />
-      <Hero eyebrow="Real estate CRM on Bitrix24" title={['Built for how property is ', 'sold in India.']} lead="Our own real estate modules on Bitrix24, built from daily work with brokers, builders and buyers. Live inventory, smart matching, site visits, WhatsApp, documents and payouts in one system." tiles={TILES.realEstate}
+      <Hero eyebrow="Real estate CRM on Bitrix24 · India & Dubai" title={['Built for how property is ', 'sold in India & Dubai.']} lead="Our own real estate modules on Bitrix24 with CoPilot AI, built from daily work with brokers, builders and buyers across India and UAE. Live inventory, Property Finder, Bayut, Dubizzle, 99acres & MagicBricks leads, smart matching, site visits, WhatsApp, documents and payouts in one system." tiles={TILES.realEstate}
         actions={<><Link className="btn primary" href="/contact?interest=real-estate">Book a 20-minute demo</Link><Link className="btn ghost" href="#modules">See the modules</Link></>}
         visual={<Screen {...broker.screens[0]} caption={undefined} eager />} />
       <ReNav current="/real-estate" />

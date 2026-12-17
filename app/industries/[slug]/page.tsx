@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: P) {
   const { slug } = await params;
   const i = INDUSTRIES.find((x) => x.slug === slug);
   if (!i) return {};
-  return pageMeta({ title: `CRM for ${i.label} on Bitrix24`, ogTitle: i.title, description: desc(i), path: `/industries/${i.slug}`, keywords: [`CRM for ${i.label.toLowerCase()}`, `${i.label.toLowerCase()} CRM India`, 'Bitrix24'] });
+  return pageMeta({ title: `Bitrix24 AI CRM for ${i.label}`, ogTitle: i.title, description: desc(i), path: `/industries/${i.slug}`, keywords: [`CRM for ${i.label.toLowerCase()}`, `${i.label.toLowerCase()} CRM India`, `${i.label.toLowerCase()} CRM Dubai`, `Bitrix24 ${i.label.toLowerCase()}`, 'Bitrix24 AI CRM'] });
 }
 
 export default async function IndustryPage({ params }: P) {
@@ -67,6 +67,8 @@ export default async function IndustryPage({ params }: P) {
             <div className="card">
               <h3 className="h4">Typical setup</h3>
               <Check items={i.setup} />
+              <h3 className="h4" style={{ marginTop: 12 }}>AI and CoPilot in {i.label.toLowerCase()}</h3>
+              <Check items={i.ai} />
               <Link className="btn dark-btn" style={{ marginTop: 8, alignSelf: 'flex-start' }} href={contactHref}>{st.cta} →</Link>
             </div>
           </div>
@@ -94,6 +96,8 @@ export default async function IndustryPage({ params }: P) {
           <div className="card">
             <h3 className="h4">What we typically set up</h3>
             <Check items={i.setup} />
+            <h3 className="h4" style={{ marginTop: 12 }}>AI and CoPilot in {i.label.toLowerCase()}</h3>
+            <Check items={i.ai} />
           </div>
         </div>
       </section>

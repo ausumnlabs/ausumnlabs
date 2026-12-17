@@ -21,7 +21,12 @@ export const metadata = {
     ogTitle: 'Never lose a lead to a missed follow-up again.',
     description: SITE.description,
     path: '/',
-    keywords: ['Bitrix24 partner Bengaluru', 'Bitrix24 partner India', 'Bitrix24 CRM', 'Bitrix24 price India', 'real estate CRM India', 'custom web development Bengaluru', 'mobile app development Bengaluru', 'IT solutions Bengaluru']
+    keywords: [
+      'Bitrix24 partner India', 'Bitrix24 partner Bengaluru', 'Bitrix24 partner Dubai', 'Bitrix24 partner UAE',
+      'Bitrix24 CRM', 'Bitrix24 Vibe+', 'Bitrix24 CoPilot AI', 'Bitrix24 price India',
+      'real estate CRM India', 'real estate CRM Dubai', 'Property Finder Bitrix24', 'Bayut Bitrix24 CRM',
+      'custom web development Bengaluru', 'mobile app development Bengaluru', 'IT solutions Bengaluru'
+    ]
   }),
   title: { absolute: 'Bitrix24 Partner in Bengaluru | CRM, Web, Mobile and IT Solutions | Ausumn Labs' }
 };
