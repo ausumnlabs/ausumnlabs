@@ -13,7 +13,7 @@ export function PlanCards() {
   const ent = ENTERPRISE_TIERS[tier];
 
   const cards: Card[] = PLAN_ROWS.map((r) => {
-    const a = r.tiers ? ent[2] : r.inr[0];
+    const y = r.tiers ? ent[2] : r.year;
     const size = r.tiers ? `${ent[0].toLocaleString('en-IN')} users, ${ent[1]}` : r.size;
     const points = (vibe ? ['Vibecode app builder', 'Unlimited Market apps and REST API'].concat(r.vibeExtra || []) : []).concat(r.points);
     return {
@@ -21,9 +21,9 @@ export function PlanCards() {
       name: vibe ? `${r.name} Vibe+` : r.name,
       fit: r.fit,
       size,
-      price: vibe ? 'On request' : inr(a),
-      per: vibe ? '' : '/month',
-      save: vibe ? undefined : `${inr(a * 12)} billed yearly`,
+      price: vibe ? 'On request' : inr(y),
+      per: vibe ? '' : '/year',
+      save: vibe ? undefined : 'Annual plan · billed yearly',
       points,
       best: !!r.best,
       tiers: r.tiers
@@ -36,13 +36,13 @@ export function PlanCards() {
       <div className="row between" style={{ marginBottom: 24, gap: 16 }}>
         <div className="seg" role="group" aria-label="Plan family">
           <button type="button" className={t(!vibe)} aria-pressed={!vibe} onClick={() => setVibe(false)}>Essentials</button>
-          <button type="button" className={t(vibe)} aria-pressed={vibe} onClick={() => setVibe(true)}>Vibe+ with AI</button>
+          <button type="button" className={t(vibe)} aria-pressed={vibe} onClick={() => setVibe(true)}>Vibe+ (GenAI)</button>
         </div>
         {!vibe && <span className="pill">Annual billing · price per company, not per user</span>}
       </div>
       {vibe && (
         <p className="notice">
-          Bitrix24 does not list Vibe+ prices in rupees yet. We will quote your India price, including the launch offer on 12-month Vibe+ plans that runs until 10 December 2026.
+          Vibe+ is Bitrix24’s GenAI plan family (CoPilot, Vibecode app builder, AI agents and MCP). Heavy AI agent or external model (BYOK) workloads can also add <b>Vibe Credits</b>. Ask us for your annual India quote with GST invoicing.
         </p>
       )}
       <div className="plans-g">
@@ -87,7 +87,7 @@ export function PlanFinder() {
   let result: { plan: string; why: string; price?: string };
   if (s.host === 1) result = { plan: s.team === 3 ? 'On-Premise Enterprise' : 'On-Premise Business', why: 'You need your own server, so On-Premise is the right family. We will size the edition to your users and check which AI features you need.' };
   else if (s.ai === 1) result = { plan: `${tier} Vibe+`, why: `You want custom apps or heavy AI use, so Vibe+ adds Vibecode and higher limits to the ${tier} plan.` };
-  else result = { plan: tier, why: s.auto === 1 ? 'Sales automation, call tracking and RPA start at Professional.' : 'This covers your team size and needs today. You can move up as you grow.', price: row ? `${inr(row.inr[0])}/month, billed annually` : undefined };
+  else result = { plan: tier, why: s.auto === 1 ? 'Sales automation, call tracking and RPA start at Professional.' : 'This covers your team size and needs today. You can move up as you grow.', price: row ? `${inr(row.year)}/year` : undefined };
 
   return (
     <div className="g2">

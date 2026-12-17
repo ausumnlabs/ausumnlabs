@@ -29,11 +29,47 @@ export default function Partner() {
           <div className="card">
             <h3 className="h4">What our partner status means for you</h3>
             <ul className="check">
-              <li>Help with Bitrix24 licences, upgrades and renewals</li>
-              <li>Help choosing between Cloud, Vibe+ and On-Premise</li>
-              <li>Local implementation, training and support</li>
-              <li>One accountable team for setup and integrations</li>
+              <li>Help with Bitrix24 licences, upgrades and annual renewals with GST invoicing</li>
+              <li>Help choosing between Essentials, Vibe+ (GenAI) and On-Premise</li>
+              <li>Live sandbox demos before you commit to a plan</li>
+              <li>Local implementation, training and ongoing support</li>
+              <li>One accountable team for setup, apps and integrations</li>
             </ul>
+          </div>
+        </div>
+      </section>
+      <section className="sec white line">
+        <div className="wrap">
+          <div className="head">
+            <p className="eyebrow" style={{ margin: 0 }}>What we add as a partner</p>
+            <h2 className="d2">More than a licence. A working system.</h2>
+            <p className="lead">Buying Bitrix24 takes minutes. As a Silver Partner, we handle the setup, integrations and adoption that make it pay off.</p>
+          </div>
+          <div className="g3">
+            <div className="card">
+              <h3 className="h4">Licences, Vibe+ and renewals</h3>
+              <p className="body">Right-sized annual plans across Cloud, Vibe+ (GenAI), Vibe Credits and On-Premise, with Indian GST invoicing and timely renewal reminders.</p>
+            </div>
+            <div className="card">
+              <h3 className="h4">Implementation and workflows</h3>
+              <p className="body">Discovery, custom CRM pipelines, smart processes, user roles and automation rules built around how your team actually sells and delivers.</p>
+            </div>
+            <div className="card">
+              <h3 className="h4">Integrations and REST API</h3>
+              <p className="body">Connect WhatsApp, telephony/IVR, property portals, Tally or ERP, payment gateways and your website or mobile app into one CRM.</p>
+            </div>
+            <div className="card">
+              <h3 className="h4">Data migration</h3>
+              <p className="body">Clean audit, field mapping, duplicate checks and test imports from Excel, Zoho, HubSpot or Salesforce before final go-live.</p>
+            </div>
+            <div className="card">
+              <h3 className="h4">On-Premise setup and support</h3>
+              <p className="body">Server sizing, installation, security hardening, updates and ongoing maintenance for businesses running Bitrix24 on their own infrastructure.</p>
+            </div>
+            <div className="card">
+              <h3 className="h4">Training and adoption</h3>
+              <p className="body">Role-based live training for sales, managers and admins, recorded walkthroughs and ongoing helpdesk support after launch.</p>
+            </div>
           </div>
         </div>
       </section>

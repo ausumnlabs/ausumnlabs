@@ -411,22 +411,22 @@ export const FAQS = [
 
 /* ---------------- Plans ---------------- */
 
-// Bitrix24 India list prices in INR per organization per month: [billed annually, billed monthly].
+// Bitrix24 India annual list prices in INR per organization per year.
 // Source: bitrix24.in/prices (checked 16 Nov 2026). Taxes such as GST may apply.
 export const PRICES_CHECKED = '16 November 2026';
 
 export const PLAN_ROWS = [
-  { key: 'basic', name: 'Basic', fit: 'Small teams getting started', size: '5 users, 24 GB', inr: [1910, 2990], points: ['Sales pipelines and recurring deals', 'Online payments', 'WhatsApp and telephony integration'] },
-  { key: 'standard', name: 'Standard', fit: 'Mid-sized businesses', size: '50 users, 100 GB', inr: [4790, 6890], points: ['Unlimited leads, invoices, estimates', 'E-signature and WhatsApp marketing', 'Unlimited projects and boards'], vibeExtra: ['Unlimited AI'] },
-  { key: 'professional', name: 'Professional', fit: 'Companies scaling on automation', size: '100 users, 1 TB', inr: [9590, 13790], points: ['Sales automation and call tracking', 'Email marketing and booking', 'RPA, HR and analytics tools'], vibeExtra: ['Unlimited AI'], best: true },
-  { key: 'enterprise', name: 'Enterprise', fit: 'Large and multi-branch teams', size: '250 users, 3 TB', inr: [19190, 27590], points: ['Unlimited branches', 'Active Directory, login history', 'Custom branding, priority support'], vibeExtra: ['Priority AI processing'], tiers: true }
+  { key: 'basic', name: 'Basic', fit: 'Small teams getting started', size: '5 users, 24 GB', year: 22920, points: ['Sales pipelines and recurring deals', 'Online payments', 'WhatsApp and telephony integration'] },
+  { key: 'standard', name: 'Standard', fit: 'Mid-sized businesses', size: '50 users, 100 GB', year: 57480, points: ['Unlimited leads, invoices, estimates', 'E-signature and WhatsApp marketing', 'Unlimited projects and boards'], vibeExtra: ['Unlimited AI'] },
+  { key: 'professional', name: 'Professional', fit: 'Companies scaling on automation', size: '100 users, 1 TB', year: 115080, points: ['Sales automation and call tracking', 'Email marketing and booking', 'RPA, HR and analytics tools'], vibeExtra: ['Unlimited AI'], best: true },
+  { key: 'enterprise', name: 'Enterprise', fit: 'Large and multi-branch teams', size: '250 users, 3 TB', year: 230280, points: ['Unlimited branches', 'Active Directory, login history', 'Custom branding, priority support'], vibeExtra: ['Priority AI processing'], tiers: true }
 ];
 
-// Enterprise user tiers: [users, storage, billed annually, billed monthly] in INR per month.
-export const ENTERPRISE_TIERS: Array<[number, string, number, number]> = [
-  [250, '3 TB', 19190, 27590], [500, '5 TB', 28790, 41390], [1000, '6 TB', 47990, 68990], [2000, '8 TB', 95990, 137990],
-  [3000, '10 TB', 143990, 206990], [4000, '12 TB', 191990, 275990], [5000, '15 TB', 239990, 344990], [6000, '18 TB', 287990, 413990],
-  [7000, '21 TB', 335990, 482990], [8000, '24 TB', 383990, 551990], [9000, '27 TB', 431990, 620990], [10000, '30 TB', 479990, 689990]
+// Enterprise user tiers: [users, storage, yearly price] in INR per year.
+export const ENTERPRISE_TIERS: Array<[number, string, number]> = [
+  [250, '3 TB', 230280], [500, '5 TB', 345480], [1000, '6 TB', 575880], [2000, '8 TB', 1151880],
+  [3000, '10 TB', 1727880], [4000, '12 TB', 2303880], [5000, '15 TB', 2879880], [6000, '18 TB', 3455880],
+  [7000, '21 TB', 4031880], [8000, '24 TB', 4607880], [9000, '27 TB', 5183880], [10000, '30 TB', 5759880]
 ];
 
 // On-Premise list prices in INR per year (bitrix24.in, checked 16 Nov 2026).

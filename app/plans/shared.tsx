@@ -5,7 +5,7 @@ import { TILES } from '@/lib/hero-tiles';
 export function PlansHero({
   eyebrow = 'Bitrix24 plans and pricing',
   title = 'Flat pricing in rupees, for your whole team.',
-  lead = 'One price per company, not per user, billed annually. Compare Cloud, Vibe+ and On-Premise, or answer four questions and we will suggest a starting point.'
+  lead = 'One price per company, not per user, on annual plans. Compare Cloud, Vibe+ and On-Premise, or answer four questions and we will suggest a starting point.'
 }: { eyebrow?: string; title?: string; lead?: string }) {
   return (
     <Hero eyebrow={eyebrow} title={title} lead={lead} tiles={TILES.plans} size="sm" />

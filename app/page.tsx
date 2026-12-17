@@ -27,7 +27,7 @@ export const metadata = {
 };
 
 export default function Home() {
-  const cloudFrom = inr(PLAN_ROWS[0].inr[0]);
+  const cloudFrom = inr(PLAN_ROWS[0].year);
   const BUILDER_SHOT = RE_MODULES.find((m) => m.slug === 'builders')!.screens[0];
   return (
     <>
@@ -51,7 +51,7 @@ export default function Home() {
           </div>
           <div className="hx-trust">
             <span><Icon name="check" size={17} stroke={2.4} />Setup, training and support</span>
-            <span><Icon name="check" size={17} stroke={2.4} />Plans from {cloudFrom}/month</span>
+            <span><Icon name="check" size={17} stroke={2.4} />Plans from {cloudFrom}/year</span>
             <span><Icon name="check" size={17} stroke={2.4} />Our own Broker and Builder CRM</span>
           </div>
           <div className="hx-stage">
@@ -87,7 +87,7 @@ export default function Home() {
             <div className="stat"><b><CountUp to={15} suffix="M+" /></b><span>organisations run on Bitrix24</span></div>
             <div className="stat"><b><CountUp to={35} suffix="+" /></b><span>tools in one workspace</span></div>
             <div className="stat"><b><CountUp to={850} suffix="+" /></b><span>apps and integrations</span></div>
-            <div className="stat"><b><CountUp to={PLAN_ROWS[0].inr[0]} prefix="₹" /></b><span>a month for Cloud, billed annually</span></div>
+            <div className="stat"><b><CountUp to={PLAN_ROWS[0].year} prefix="₹" /></b><span>a year for Cloud</span></div>
           </div>
           <p className="small" style={{ marginTop: 14 }}>Platform figures and prices published by Bitrix24.</p>
         </div>
@@ -196,7 +196,7 @@ export default function Home() {
             <p className="lead">Bitrix24 is priced per company, not per user. We help you pick the right plan for your team size and needs.</p>
           </div>
           <div className="g3">
-            <Link className="card" href="/plans"><span className="ic g"><Icon name="cloud" /></span><h3 className="d3">Cloud</h3><p className="body">Start quickly, from 5 users to large teams. Bitrix24 hosts everything.</p><p className="h4" style={{ marginTop: 'auto' }}>From {cloudFrom}<span className="small"> /month, billed annually</span></p></Link>
+            <Link className="card" href="/plans"><span className="ic g"><Icon name="cloud" /></span><h3 className="d3">Cloud</h3><p className="body">Start quickly, from 5 users to large teams. Bitrix24 hosts everything.</p><p className="h4" style={{ marginTop: 'auto' }}>From {cloudFrom}<span className="small"> /year</span></p></Link>
             <Link className="card" href="/ai/vibe-plus"><span className="ic g"><Icon name="spark" /></span><h3 className="d3">Vibe+</h3><p className="body">Adds Vibecode, unlimited AI, MCP and unlimited REST API to Cloud.</p><p className="h4" style={{ marginTop: 'auto' }}>India price on request</p></Link>
             <Link className="card" href="/plans/on-premise"><span className="ic g"><Icon name="lock" /></span><h3 className="d3">On-Premise</h3><p className="body">Run on your own server or private cloud, with source code access.</p><p className="h4" style={{ marginTop: 'auto' }}>From {inr(ONPREM_INR.business)}<span className="small"> /year</span></p></Link>
           </div>
