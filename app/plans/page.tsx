@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { CtaBand, JsonLd } from '@/components/ui';
-import { PlanCards } from '@/components/Plans';
+import { CostCalculator, PlanCards } from '@/components/Plans';
 import { PRICES_CHECKED } from '@/lib/content';
 import { breadcrumbLd, pageMeta } from '@/lib/seo';
 import { PlansHero, PlansNav } from './shared';
@@ -44,6 +44,11 @@ export default function PlansPage() {
               <Link className="linkbtn" style={{ marginTop: 'auto' }} href="/about/partner">See partner benefits →</Link>
             </div>
           </div>
+        </div>
+      </section>
+      <section className="sec white line">
+        <div className="wrap">
+          <CostCalculator />
         </div>
       </section>
       <CtaBand />

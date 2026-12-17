@@ -11,7 +11,7 @@ import { SITE } from '@/lib/site';
 export const metadata = pageMeta({
   title: 'Contact Ausumn Labs: Book a Bitrix24 Demo',
   ogTitle: 'See your own sales process inside Bitrix24.',
-  description: 'Book a free Bitrix24 demo or CRM audit, or talk to us about a website, mobile app or IT project. Call +91 93680 79747 or WhatsApp Ausumn Labs, Bengaluru.',
+  description: 'Book a free Bitrix24 demo or CRM audit, or talk to us about a website, mobile app or IT project. Call +91 70190 93753 or WhatsApp Ausumn Labs, Bengaluru.',
   path: '/contact',
   keywords: ['Bitrix24 demo', 'contact Bitrix24 partner Bengaluru', 'free CRM audit']
 });

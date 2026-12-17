@@ -115,3 +115,61 @@ export function PlanFinder() {
     </div>
   );
 }
+
+const TEAM_SIZES = [5, 15, 25, 50, 100, 250];
+const SEAT_RATES = [1000, 1500, 2500];
+
+export function CostCalculator() {
+  const [users, setUsers] = useState(25);
+  const [seatRate, setSeatRate] = useState(1500);
+
+  const plan =
+    users <= 5 ? PLAN_ROWS[0] : users <= 50 ? PLAN_ROWS[1] : users <= 100 ? PLAN_ROWS[2] : PLAN_ROWS[3];
+  const bitrixAnnual = plan.year;
+  const perUserAnnual = users * seatRate * 12;
+  const savings = perUserAnnual - bitrixAnnual;
+
+  return (
+    <div className="g2">
+      <div className="stack" style={{ gap: 22 }}>
+        <div className="stack" style={{ gap: 8 }}>
+          <p className="eyebrow" style={{ margin: 0 }}>Flat-rate vs. per-user CRM</p>
+          <h2 className="d2">See how much annual flat pricing saves.</h2>
+          <p className="body">Most CRMs charge per user every month. Bitrix24 charges one annual price for your whole company.</p>
+        </div>
+        <fieldset className="fieldset">
+          <legend className="h4">Team size (users)</legend>
+          <div className="opts">
+            {TEAM_SIZES.map((n) => (
+              <button key={n} type="button" className={users === n ? 'opt on' : 'opt'} aria-pressed={users === n} onClick={() => setUsers(n)}>
+                {n} users
+              </button>
+            ))}
+          </div>
+        </fieldset>
+        <fieldset className="fieldset">
+          <legend className="h4">Typical per-user CRM price (per user / month)</legend>
+          <div className="opts">
+            {SEAT_RATES.map((r) => (
+              <button key={r} type="button" className={seatRate === r ? 'opt on' : 'opt'} aria-pressed={seatRate === r} onClick={() => setSeatRate(r)}>
+                {inr(r)}/user
+              </button>
+            ))}
+          </div>
+        </fieldset>
+      </div>
+      <div className="result dark" aria-live="polite">
+        <span className="eyebrow" style={{ margin: 0 }}>Bitrix24 {plan.name} (Annual)</span>
+        <h3 className="d2">{inr(bitrixAnnual)}<span className="small" style={{ fontWeight: 400 }}> /year</span></h3>
+        <p className="body">
+          A {users}-user team on a {inr(seatRate)}/user/month CRM pays <b>{inr(perUserAnnual)}/year</b>.
+          {savings > 0 ? <> You save roughly <b style={{ color: 'var(--amber)' }}>{inr(savings)}/year</b> with Bitrix24.</> : null}
+        </p>
+        <div className="row btns">
+          <Link className="btn primary" href={`/contact?interest=plans&plan=${encodeURIComponent(plan.name)}`}>Get a written quote</Link>
+        </div>
+        <p className="small">Illustrative comparison based on Bitrix24 India annual list prices; GST extra.</p>
+      </div>
+    </div>
+  );
+}

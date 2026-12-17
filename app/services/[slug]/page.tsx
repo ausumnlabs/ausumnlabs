@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import { Check, CtaBand, Faq, JsonLd, Steps, SubNav } from '@/components/ui';
 import { SERVICES } from '@/lib/content';
 import { breadcrumbLd, faqLd, pageMeta, serviceLd } from '@/lib/seo';
+import { SITE } from '@/lib/site';
 
 type P = { params: Promise<{ slug: string }> };
 
@@ -39,7 +40,7 @@ export default async function ServicePage({ params }: P) {
     <>
       <JsonLd data={ld} />
       <Hero eyebrow={s.eyebrow} title={s.title} lead={s.text} tiles={TILES.services} size="sm"
-        actions={<><Link className="btn primary" href={contactHref}>{s.cta}</Link><a className="btn ghost" href="https://wa.me/919368079747" target="_blank" rel="noopener">WhatsApp us</a></>} />
+        actions={<><Link className="btn primary" href={contactHref}>{s.cta}</Link><a className="btn ghost" href={SITE.whatsapp} target="_blank" rel="noopener">WhatsApp us</a></>} />
       <SubNav label={s.group === 'bitrix24' ? 'Bitrix24 services' : 'Development and IT services'} items={siblings.map((x) => ({ href: `/services/${x.slug}`, label: x.label }))} current={path} />
       <section className="sec">
         <div className="wrap g2">

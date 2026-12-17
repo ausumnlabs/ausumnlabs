@@ -5,12 +5,10 @@ export const SITE = {
   tagline: 'Bitrix24 Silver Partner and complete IT solutions, Bengaluru',
   description:
     'Ausumn Labs is a Bitrix24 Silver Partner in Bengaluru. We implement Bitrix24 CRM and AI, build custom websites and mobile apps, and deliver complete IT solutions for growing Indian businesses, with a deep focus on real estate.',
-  phone: '+91 93680 79747',
-  phoneHref: 'tel:+919368079747',
-  phone2: '+91 98454 11072',
-  phone2Href: 'tel:+919845411072',
-  email: 'hello@ausumnlabs.in',
-  whatsapp: 'https://wa.me/919368079747',
+  phone: '+91 70190 93753',
+  phoneHref: 'tel:+917019093753',
+  email: 'ausumnlabs@gmail.com',
+  whatsapp: 'https://wa.me/917019093753',
   address: {
     street: 'Prestige Lakeside Habitat, Varthur',
     city: 'Bengaluru',
