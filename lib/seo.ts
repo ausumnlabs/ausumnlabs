@@ -82,7 +82,7 @@ export function orgLd() {
       legalName: SITE.legalName,
       url: SITE.url,
       logo: `${SITE.url}/brand/ausumn-labs.svg`,
-      email: SITE.email,
+      email: SITE.seoEmail,
       telephone: SITE.phone,
       slogan: 'Complete IT Solutions',
       description: SITE.description,
@@ -91,7 +91,7 @@ export function orgLd() {
         'Real estate CRM', 'Real estate CRM Dubai', 'Property Finder CRM', 'Bayut CRM', 'Business process automation',
         'Custom web development', 'Mobile app development', 'Artificial intelligence', 'Data analytics', 'Cloud computing', 'IT consulting'
       ],
-      contactPoint: [{ '@type': 'ContactPoint', telephone: SITE.phone, email: SITE.email, contactType: 'sales', areaServed: 'IN', availableLanguage: ['en', 'hi'] }]
+      contactPoint: [{ '@type': 'ContactPoint', telephone: SITE.phone, email: SITE.seoEmail, contactType: 'sales', areaServed: 'IN', availableLanguage: ['en', 'hi'] }]
     },
     {
       '@context': 'https://schema.org',
@@ -102,7 +102,7 @@ export function orgLd() {
       url: SITE.url,
       image: `${SITE.url}/brand/ausumn-labs.svg`,
       telephone: SITE.phone,
-      email: SITE.email,
+      email: SITE.seoEmail,
       address: {
         '@type': 'PostalAddress',
         streetAddress: SITE.address.street,

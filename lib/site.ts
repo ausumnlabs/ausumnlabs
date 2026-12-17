@@ -7,7 +7,8 @@ export const SITE = {
     'Ausumn Labs is a certified Bitrix24 Silver Partner serving India and Dubai (UAE). We implement Bitrix24 CRM, Vibe+ GenAI, CoPilot and Vibecode, build custom websites and mobile apps, and deliver specialized Real Estate CRM for brokers, builders and agencies.',
   phone: '+91 70190 93753',
   phoneHref: 'tel:+917019093753',
-  email: 'ausumnlabs@gmail.com',
+  email: 'hello@ausumnlabs.in',
+  seoEmail: 'ausumnlabs@gmail.com',
   whatsapp: 'https://wa.me/917019093753',
   address: {
     street: 'Prestige Lakeside Habitat, Varthur',
