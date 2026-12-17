@@ -53,5 +53,12 @@ export const INDUSTRY_ICONS: Record<string, IconName[]> = {
   construction: ['helmet', 'building', 'file', 'grid', 'truck', 'briefcase'],
   education: ['cap', 'building', 'book', 'monitor', 'pin', 'users'],
   retail: ['bag', 'users', 'building', 'heart', 'phone', 'grid'],
-  'professional-services': ['briefcase', 'file', 'chart', 'code', 'search', 'users']
+  'professional-services': ['briefcase', 'file', 'chart', 'code', 'search', 'users'],
+  legal: ['file', 'lock', 'calendar', 'briefcase', 'search', 'users'],
+  'it-agencies': ['code', 'monitor', 'chart', 'spark', 'users', 'grid'],
+  'call-center': ['call', 'chat', 'inbox', 'spark', 'users', 'chart'],
+  'transportation-storage': ['truck', 'pin', 'file', 'clock', 'grid', 'chart'],
+  restaurant: ['bag', 'calendar', 'chat', 'heart', 'users', 'spark'],
+  travel: ['pin', 'calendar', 'file', 'chat', 'heart', 'spark'],
+  'remote-work': ['monitor', 'users', 'chat', 'clock', 'grid', 'spark']
 };

@@ -4,7 +4,7 @@ import { TILES } from '@/lib/hero-tiles';
 import type { CSSProperties } from 'react';
 import { CtaBand, JsonLd } from '@/components/ui';
 import { Bubbles } from '@/components/IndustryMotion';
-import { INDUSTRIES } from '@/lib/content';
+import { INDUSTRIES, SOLUTION_ROLES, SOLUTION_SIZES } from '@/lib/content';
 import { INDUSTRY_STORIES } from '@/lib/industry-stories';
 import { breadcrumbLd, pageMeta } from '@/lib/seo';
 
@@ -52,6 +52,44 @@ export default function Industries() {
                 </Link>
               );
             })}
+          </div>
+        </div>
+      </section>
+      <section className="sec white line">
+        <div className="wrap">
+          <div className="head">
+            <p className="eyebrow" style={{ margin: 0 }}>By business size</p>
+            <h2 className="d2">Sized for where you are today.</h2>
+            <p className="lead">Start with 5 users or run 10,000+ across branches — flat annual company pricing scales with you.</p>
+          </div>
+          <div className="g4">
+            {SOLUTION_SIZES.map((s) => (
+              <Link key={s.title} className="card" href={s.href}>
+                <span className="pill">{s.tag}</span>
+                <h3 className="h4" style={{ fontSize: 20 }}>{s.title}</h3>
+                <p className="body">{s.text}</p>
+                <span className="linkbtn" style={{ marginTop: 'auto' }}>{s.plan} →</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section className="sec line">
+        <div className="wrap">
+          <div className="head">
+            <p className="eyebrow" style={{ margin: 0 }}>By role &amp; department</p>
+            <h2 className="d2">Built for every team in your company.</h2>
+            <p className="lead">Sales, marketing, project delivery, HR, support and leadership all work from one connected record.</p>
+          </div>
+          <div className="g3">
+            {SOLUTION_ROLES.map((r) => (
+              <Link key={r.role} className="card" href={r.href}>
+                <span className="pill ember">{r.role}</span>
+                <h3 className="d3">{r.title}</h3>
+                <p className="body">{r.text}</p>
+                <span className="linkbtn" style={{ marginTop: 'auto' }}>Explore tool →</span>
+              </Link>
+            ))}
           </div>
         </div>
       </section>

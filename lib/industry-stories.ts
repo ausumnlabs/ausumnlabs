@@ -226,6 +226,209 @@ export const INDUSTRY_STORIES: Record<string, IndustryStory> = {
         card: { title: 'Client', who: 'Nova Foods', meta: 'Client since 2025', chips: ['Renewal in 60 days', 'NPS 9'], status: 'Payroll services proposed', rows: [['Services', '2 active'], ['Renewal', 'March'], ['Opportunity', 'Payroll']] } }
     ],
     fit: 'Bitrix24 manages clients, proposals, projects, time and billing follow-ups. It does not replace your accounting software; we connect it through its API where available.'
+  },
+
+  legal: {
+    accent: '#0F766E', soft: '#E0F5F2', ink: '#115E59', accent2: '#2563EB',
+    hero: {
+      eyebrow: 'Bitrix24 CRM for legal · Law firms · Advocates · Corporate legal',
+      title: ['Every matter, ', 'client and deadline', ' on record.'],
+      lead: 'Client intake, conflict checks, matter documents, court or filing deadlines and retainer billing in one secure workspace.',
+      note: 'Supports Cloud or self-hosted On-Premise for strict data control.'
+    },
+    segments: [
+      { who: 'law firms', shows: ['Scattered matter files', 'Missed follow-ups'], explore: ['Matter CRM', 'Document drive', 'Permissions'] },
+      { who: 'corporate legal teams', shows: ['Contract bottlenecks', 'Approval delays'], explore: ['Contract approvals', 'SLA tracking', 'Legal intake'] },
+      { who: 'IP & trademark practices', shows: ['Renewal dates missed', 'Client chasing'], explore: ['Renewal reminders', 'Filing stages', 'Client portal'] },
+      { who: 'real estate & RERA counsel', shows: ['Title check delays', 'Agreement revisions'], explore: ['Due diligence', 'E-signature', 'Document checklists'] },
+      { who: 'compliance & advisory firms', shows: ['Recurring deadlines', 'Unbilled hours'], explore: ['Recurring tasks', 'Time tracking', 'Retainers'] }
+    ],
+    whoLead: 'Different practices, one method: intake every client cleanly, never miss a filing date, and bill every hour. Scroll down to follow one matter.',
+    storyEyebrow: 'The matter journey', storyTitle: ['Now, let’s follow ', 'one matter.'], storyLead: 'From the first consultation to closing and billing, here is what Bitrix24 does at every step.', cta: 'Book a legal CRM demo',
+    steps: [
+      { key: 'intake', label: 'Intake', title: 'Every enquiry logged and checked.', text: 'Website, referral, WhatsApp and phone enquiries become intake records with conflict-check fields and partner assignment.', tags: ['Client intake', 'Conflict checks', 'Partner routing'],
+        card: { title: 'New intake', who: 'Apex Logistics · Contract dispute', meta: 'Referral · 10 min ago', chips: ['Commercial', 'High priority'], status: 'Consultation to schedule', rows: [['Source', 'Partner referral'], ['Assigned', 'Adv. Nair'], ['Conflict check', 'Cleared']] } },
+      { key: 'consult', label: 'Consult', title: 'Consultations summarized by CoPilot.', text: 'Calls and video consultations are transcribed by CoPilot AI, with key facts and next steps saved to the matter record.', tags: ['CoPilot AI', 'Call summaries', 'Action items'],
+        card: { title: 'Consultation', who: 'Call with Apex Logistics · 22 min', meta: 'Transcribed by CoPilot', chips: ['Retainer agreed', 'Docs needed'], status: 'Engagement letter ready', rows: [['Summary', 'Saved to deal'], ['Next step', 'Send engagement'], ['Access', 'Partner + Associate']] } },
+      { key: 'matter', label: 'Matter', title: 'Documents and permissions locked.', text: 'Case files, evidence and drafts sit in Bitrix24 Drive with role-based permissions so only the assigned legal team sees them.', tags: ['Role permissions', 'Bitrix24 Drive', 'Version history'],
+        card: { title: 'Matter file', who: 'MAT-409 · Apex Commercial', meta: 'Active · 14 documents', chips: ['NDA signed', 'KYC complete'], status: 'Draft notice under review', rows: [['Folder', 'Drive · Restricted'], ['Lead', 'Adv. Nair'], ['Associate', 'Meera K.']] } },
+      { key: 'deadlines', label: 'Deadlines', title: 'Hearings and filings never slip.', text: 'Every court date, statutory filing and response deadline creates automated tasks and manager alerts days in advance.', tags: ['Deadline alerts', 'Shared calendars', 'Recurring tasks'],
+        card: { title: 'Upcoming filing', who: 'Reply due · NCLT Bench', meta: 'Due in 5 days', chips: ['Calendar synced', 'Checklist 4/5'], status: 'Partner review scheduled', rows: [['Filing date', '22 Dec'], ['Reminder', '72 h & 24 h'], ['Owner', 'Meera K.']] } },
+      { key: 'billing', label: 'Billing', title: 'Tracked hours and retainers billed.', text: 'Log billable hours directly on tasks, generate retainer or milestone invoices and send payment links.', tags: ['Time tracking', 'Retainer invoices', 'Payment links'],
+        card: { title: 'Invoice', who: 'INV-882 · December retainer', meta: 'Sent · Due in 10 days', chips: ['14.5 h logged', 'E-invoice'], status: 'Payment reminder set', rows: [['Retainer', 'Active'], ['Hours', '14.5 h'], ['Status', 'Sent to client']] } },
+      { key: 'close', label: 'Renewal', title: 'Clean closure and ongoing counsel.', text: 'Archive completed matters cleanly, track annual IP/compliance renewals and keep corporate clients on retainer.', tags: ['Matter archive', 'Annual renewals', 'Client retention'],
+        card: { title: 'Client account', who: 'Apex Logistics', meta: 'Retainer client', chips: ['3 matters closed', 'Annual audit'], status: 'Renewal check in 60 days', rows: [['Matters', '3'], ['Satisfaction', 'High'], ['Next', 'Annual contract review']] } }
+    ],
+    fit: 'Bitrix24 manages client intake, matters, deadlines, documents and billing. For stricter data residency, we can deploy On-Premise on your own server.'
+  },
+
+  'it-agencies': {
+    accent: '#0284C7', soft: '#E0F2FE', ink: '#0369A1', accent2: '#6366F1',
+    hero: {
+      eyebrow: 'Bitrix24 CRM for IT & agencies · Software · Marketing · Digital',
+      title: ['From pitch to ', 'sprint delivery', ' and retainers.'],
+      lead: 'Sales pipelines, Scrum and Kanban boards, client workgroups, SLA helpdesks and retainer billing in one connected workspace.',
+      note: 'Connects to GitHub, GitLab, Slack, Jira or accounting tools via REST API & MCP.'
+    },
+    segments: [
+      { who: 'software & IT companies', shows: ['Scope creep', 'Support SLAs missed'], explore: ['Scrum & sprints', 'Support desk', 'AMC renewals'] },
+      { who: 'digital marketing agencies', shows: ['Client approvals stuck', 'Campaign chaos'], explore: ['Client portals', 'Campaign tasks', 'Retainers'] },
+      { who: 'web & app studios', shows: ['Estimates vs actual hours', 'Handover gaps'], explore: ['Time tracking', 'Milestone billing', 'Bug tracking'] },
+      { who: 'managed service providers', shows: ['Tickets in email', 'Renewal surprises'], explore: ['Omnichannel tickets', 'SLA timers', 'Contract alerts'] },
+      { who: 'performance & SEO teams', shows: ['Monthly reporting by hand', 'Lead attribution'], explore: ['BI Builder', 'Ad integrations', 'Client dashboards'] }
+    ],
+    whoLead: 'Different teams, one method: win the project, deliver sprints transparently, and keep retainers renewing. Scroll down to follow one client.',
+    storyEyebrow: 'The agency journey', storyTitle: ['Now, let’s follow ', 'one client.'], storyLead: 'From the first discovery call to sprint delivery and retainer renewal, here is what Bitrix24 does.', cta: 'Book an agency demo',
+    steps: [
+      { key: 'pitch', label: 'Lead', title: 'Every inbound lead qualified fast.', text: 'Website, LinkedIn, WhatsApp and referral leads land in CRM with source attribution and instant owner assignment.', tags: ['Lead capture', 'Source ROI', 'Auto-assignment'],
+        card: { title: 'New lead', who: 'Zest Foods · E-commerce + SEO', meta: 'Website · 5 min ago', chips: ['Web build', 'Monthly SEO'], status: 'Discovery call booked', rows: [['Source', 'Google Search'], ['Owner', 'Arjun · Solutions'], ['Budget', 'Qualified']] } },
+      { key: 'scope', label: 'Proposal', title: 'Proposals & kickoff notes by CoPilot.', text: 'CoPilot transcribes discovery calls, summarizes requirements and helps draft scoped proposals with e-signature.', tags: ['CoPilot AI', 'Proposals', 'E-signature'],
+        card: { title: 'Proposal', who: 'PR-512 · Storefront + Retainer', meta: 'E-signed · Advance paid', chips: ['Scope locked', 'Kickoff ready'], status: 'Project created automatically', rows: [['Build', '6 weeks'], ['Retainer', '12 months'], ['Advance', '40% paid']] } },
+      { key: 'sprint', label: 'Sprints', title: 'Scrum, Kanban and Gantt in one place.', text: 'Winning the deal automatically launches the project with sprint boards, task checklists and team workload views.', tags: ['Scrum & Kanban', 'Gantt charts', 'Workload'],
+        card: { title: 'Sprint 2', who: 'Zest Foods · Checkout & CRM sync', meta: '12 of 15 story points done', chips: ['On schedule', 'QA active'], status: 'Client review Friday', rows: [['Team', '4 devs + 1 PM'], ['Hours', '64 h logged'], ['Blockers', '0']] } },
+      { key: 'portal', label: 'Client view', title: 'Clients approve work without email chains.', text: 'Invite clients into external workgroups with clear permissions so deliverables, feedback and sign-offs stay in one thread.', tags: ['External workgroups', 'Approvals', 'Bitrix24 Drive'],
+        card: { title: 'Client approval', who: 'Homepage & PDP design', meta: 'Approved by client', chips: ['Workgroup', 'Files versioned'], status: 'Moving to staging', rows: [['Comments', '3 resolved'], ['Sign-off', 'Recorded'], ['Next', 'UAT link']] } },
+      { key: 'support', label: 'Support', title: 'Post-launch tickets with SLA timers.', text: 'Support emails, WhatsApp messages and portal forms become tracked tickets with priority SLAs and AI routing.', tags: ['Support desk', 'SLA timers', 'AI routing'],
+        card: { title: 'Support ticket', who: 'TKT-904 · Payment webhook check', meta: 'P1 · SLA 2 h', chips: ['Assigned to DevOps', 'Within SLA'], status: 'Resolved in 38 min', rows: [['Channel', 'WhatsApp + Email'], ['SLA', '96% met'], ['Owner', 'Karan']] } },
+      { key: 'retainer', label: 'Retainer', title: 'Utilisation, BI dashboards & renewals.', text: 'BI Builder shows project margin, logged hours and upcoming retainer or AMC renewals before contracts expire.', tags: ['BI Builder', 'Time vs budget', 'Renewal alerts'],
+        card: { title: 'Account health', who: 'Zest Foods', meta: 'Retainer month 6', chips: ['Margin 42%', 'NPS 9/10'], status: 'Upsell: Mobile app proposed', rows: [['Hours used', '38 / 40 h'], ['SLA', '98%'], ['Renewal', 'In 6 months']] } }
+    ],
+    fit: 'Bitrix24 runs your CRM, sprints, client portals, support SLAs and billing. We can also connect GitHub, Jira or accounting tools via REST API and MCP.'
+  },
+
+  'call-center': {
+    accent: '#0891B2', soft: '#E0F7FA', ink: '#0E7490', accent2: '#2563EB',
+    hero: {
+      eyebrow: 'Bitrix24 Contact Center · Voice · WhatsApp · Chat · Email',
+      title: ['Every call, ', 'WhatsApp and ticket', ' in one queue.'],
+      lead: 'Route inbound calls, IVR, WhatsApp, live chat and email to available agents with recordings, SLAs and CoPilot AI call scoring.',
+      note: 'Works with cloud telephony, SIP trunks and WhatsApp Business API.'
+    },
+    segments: [
+      { who: 'inbound support desks', shows: ['Long hold times', 'Repeated customer questions'], explore: ['IVR routing', 'Ticket SLAs', 'AI FAQ bot'] },
+      { who: 'outbound sales teams', shows: ['Missed callbacks', 'No call recordings'], explore: ['Click-to-call', 'Call logging', 'CoPilot summaries'] },
+      { who: 'BPO & shared services', shows: ['No agent KPIs', 'Channel silos'], explore: ['Queue dashboards', 'Agent workload', 'BI Builder'] },
+      { who: 'helplines & service centers', shows: ['Dropped calls lost', 'Slow escalations'], explore: ['Missed-call tasks', 'Manager alerts', 'WhatsApp follow-ups'] }
+    ],
+    whoLead: 'Different queues, one method: answer faster, log every conversation on the CRM record, and never drop a callback. Scroll down to follow one call.',
+    storyEyebrow: 'The call journey', storyTitle: ['Now, let’s follow ', 'one call.'], storyLead: 'From the first ring to resolution and QA, here is what Bitrix24 does.', cta: 'Book a contact center demo',
+    steps: [
+      { key: 'inbound', label: 'Inbound', title: 'Calls, WhatsApp and chat in one inbox.', text: 'IVR, cloud telephony, WhatsApp and website chat land in one unified queue with customer history already open.', tags: ['IVR & telephony', 'WhatsApp inbox', 'Screen pop'],
+        card: { title: 'Incoming call', who: 'Priya K. · Order #4412', meta: 'IVR Sales queue · 00:08', chips: ['Returning client', 'VIP'], status: 'Routed to available agent', rows: [['Channel', 'Cloud telephony'], ['Queue', 'Support Tier 1'], ['Wait time', '8 sec']] } },
+      { key: 'route', label: 'Route', title: 'Missed calls create instant callbacks.', text: 'If all agents are busy, missed calls automatically create a high-priority callback task and send an automated WhatsApp acknowledgement.', tags: ['Auto-routing', 'Missed-call tasks', 'WhatsApp auto-reply'],
+        card: { title: 'Queue routing', who: 'Agent: Rohan S.', meta: 'Connected · Recording on', chips: ['SLA 2 min', 'CRM matched'], status: 'Call in progress', rows: [['Agent', 'Rohan S.'], ['Open deals', '1'], ['SLA target', '95%']] } },
+      { key: 'copilot', label: 'CoPilot', title: 'Call transcribed and summarized by AI.', text: 'CoPilot transcribes the call, fills CRM fields and scores script adherence so supervisors don’t have to listen to every recording.', tags: ['CoPilot AI', 'Speech analytics', 'Auto-fill CRM'],
+        card: { title: 'CoPilot summary', who: 'Call · 4 min 12 sec', meta: 'Transcribed automatically', chips: ['Sentiment: Positive', 'Resolved'], status: 'Next step saved to deal', rows: [['Topic', 'Delivery reschedule'], ['Action', 'Slot moved to Sat'], ['Score', '9/10']] } },
+      { key: 'followup', label: 'Follow-up', title: 'Follow-up on WhatsApp in one tap.', text: 'Send confirmation messages, payment links or feedback surveys on WhatsApp directly from the CRM timeline.', tags: ['WhatsApp templates', 'CSAT survey', 'One timeline'],
+        card: { title: 'Customer update', who: 'CSAT 5/5 received', meta: 'WhatsApp · 1 min later', chips: ['Confirmed', 'Closed'], status: 'Ticket marked Resolved', rows: [['CSAT', '5 of 5'], ['Time to close', '6 min'], ['Channel', 'WhatsApp']] } }
+    ],
+    fit: 'Bitrix24 Contact Center connects your existing SIP/cloud telephony and WhatsApp provider directly to CRM.'
+  },
+
+  'transportation-storage': {
+    accent: '#B45309', soft: '#FEF3C7', ink: '#92400E', accent2: '#0F766E',
+    hero: {
+      eyebrow: 'Bitrix24 CRM for logistics · Freight · Warehousing · Fleet',
+      title: ['Track every ', 'shipment, slot and POD', ' in one CRM.'],
+      lead: 'Freight RFQs, rate quotes, fleet dispatch, warehouse storage contracts and proof-of-delivery billing in one place.',
+      note: 'Connects with GPS, ERP and accounting tools via REST API.'
+    },
+    segments: [
+      { who: 'freight & 3PL providers', shows: ['RFQs lost in email', 'Delayed rate quotes'], explore: ['RFQ pipeline', 'Rate cards', 'Dispatch alerts'] },
+      { who: 'warehousing & cold storage', shows: ['Space tracking on Excel', 'Renewal gaps'], explore: ['Bay & pallet tracking', 'Storage contracts', 'Monthly billing'] },
+      { who: 'fleet & transport operators', shows: ['POD chasing', 'Unbilled trips'], explore: ['Trip tasks', 'POD uploads', 'Invoice triggers'] }
+    ],
+    whoLead: 'Different loads, one method: quote fast, track dispatch cleanly, and bill the moment POD arrives. Scroll down to follow one shipment.',
+    storyEyebrow: 'The shipment journey', storyTitle: ['Now, let’s follow ', 'one shipment.'], storyLead: 'From RFQ to proof of delivery and payment, here is what Bitrix24 does.', cta: 'Book a logistics CRM demo',
+    steps: [
+      { key: 'rfq', label: 'RFQ', title: 'Every lane enquiry captured.', text: 'Email, website and WhatsApp RFQs become deals with origin, destination, weight and vehicle type.', tags: ['RFQ capture', 'Route fields', 'Auto-assignment'],
+        card: { title: 'New RFQ', who: 'BLR → DXB · 12 pallets', meta: 'Email · 15 min ago', chips: ['Cold chain', 'Urgent'], status: 'Quote due in 2 h', rows: [['Origin', 'Bengaluru'], ['Dest', 'Dubai'], ['Owner', 'Vikram']] } },
+      { key: 'quote', label: 'Quote', title: 'Rate quotes sent in minutes.', text: 'Generate standardized rate quotes from your lane catalog and track client approvals.', tags: ['Rate cards', 'PDF quotes', 'Follow-up tasks'],
+        card: { title: 'Quotation', who: 'QT-710 · 12 pallets', meta: 'Approved by client', chips: ['Rate locked', 'Insurance added'], status: 'Dispatch scheduled', rows: [['Vehicle', 'Reefer 20 ft'], ['Transit', '4 days'], ['Valid', '7 days']] } },
+      { key: 'dispatch', label: 'Dispatch', title: 'Dispatch and milestones visible.', text: 'Assign driver/carrier tasks, log checkpoints from mobile and send automated WhatsApp ETA updates.', tags: ['Mobile updates', 'Milestone alerts', 'WhatsApp ETA'],
+        card: { title: 'In transit', who: 'LR-8821 · En route', meta: 'Checkpoint 2 cleared', chips: ['On time', 'ETA tomorrow'], status: 'Client notified on WhatsApp', rows: [['Driver', 'Suresh'], ['Status', 'In transit'], ['ETA', '18:00']] } },
+      { key: 'pod', label: 'POD & Bill', title: 'POD uploaded, invoice triggered.', text: 'Once proof of delivery is uploaded from the mobile app, accounts gets an instant invoicing task.', tags: ['POD upload', 'Accounts handoff', 'Payment reminders'],
+        card: { title: 'Delivered', who: 'POD signed · INV-9041', meta: 'Invoice sent', chips: ['POD attached', 'Due in 15 days'], status: 'Payment reminder set', rows: [['POD', 'Verified'], ['Invoice', 'Sent'], ['Balance', 'Pending']] } }
+    ],
+    fit: 'Bitrix24 manages shipper enquiries, quotes, dispatch tasks and billing follow-ups alongside your TMS or Tally/ERP.'
+  },
+
+  restaurant: {
+    accent: '#DC2626', soft: '#FEE2E2', ink: '#991B1B', accent2: '#D97706',
+    hero: {
+      eyebrow: 'Bitrix24 CRM for restaurants · Dining · Catering · Cloud kitchens',
+      title: ['Reservations, ', 'catering and repeat guests', ' in one place.'],
+      lead: 'Capture table bookings, corporate catering enquiries, WhatsApp orders and guest feedback on one unified guest profile.',
+      note: 'Works alongside your POS and delivery aggregators via API.'
+    },
+    segments: [
+      { who: 'multi-outlet restaurants', shows: ['No unified guest list', 'Missed VIP bookings'], explore: ['Guest CRM', 'Outlet routing', 'VIP alerts'] },
+      { who: 'catering & banquet teams', shows: ['Event enquiries lost', 'Slow menu quotes'], explore: ['Catering pipeline', 'Menu quotes', 'Advance links'] },
+      { who: 'cloud kitchens & bakeries', shows: ['WhatsApp orders missed', 'No repeat nurture'], explore: ['WhatsApp orders', 'Festive campaigns', 'Loyalty offers'] }
+    ],
+    whoLead: 'Different outlets, one method: answer every booking fast, close catering deals, and bring guests back. Scroll down to follow one enquiry.',
+    storyEyebrow: 'The guest journey', storyTitle: ['Now, let’s follow ', 'one booking.'], storyLead: 'From an enquiry on Instagram or WhatsApp to a repeat guest, here is what Bitrix24 does.', cta: 'Book a restaurant CRM demo',
+    steps: [
+      { key: 'enquiry', label: 'Enquiry', title: 'Instagram, WhatsApp & web bookings.', text: 'Every table or catering enquiry lands in one inbox with guest count, date and outlet.', tags: ['WhatsApp & IG', 'Outlet routing', 'Instant reply'],
+        card: { title: 'Catering enquiry', who: 'Corporate lunch · 80 pax', meta: 'Instagram · 4 min ago', chips: ['Indiranagar', 'Veg + Non-veg'], status: 'Send menu on WhatsApp', rows: [['Guests', '80'], ['Date', '24 Dec'], ['Owner', 'Events desk']] } },
+      { key: 'quote', label: 'Quote', title: 'Menu quotes & advance payment links.', text: 'Share customizable menu packages and collect booking advances online in one tap.', tags: ['Menu packages', 'Payment links', 'Tasting reminders'],
+        card: { title: 'Booking confirmed', who: 'EV-304 · 80 pax', meta: '50% advance paid', chips: ['Menu locked', 'Kitchen notified'], status: 'Prep tasks created', rows: [['Advance', 'Paid via UPI'], ['Kitchen', 'Assigned'], ['Event', '24 Dec 12:30']] } },
+      { key: 'repeat', label: 'Repeat', title: 'Feedback and occasion campaigns.', text: 'Collect Google reviews automatically after events and send birthday/anniversary offers on WhatsApp.', tags: ['Review requests', 'Occasion reminders', 'WhatsApp campaigns'],
+        card: { title: 'Guest profile', who: 'Neha M. · 4 visits', meta: '5-star review received', chips: ['VIP guest', 'Anniversary in Feb'], status: 'Festive offer scheduled', rows: [['Visits', '4'], ['Events', '1'], ['Rating', '5/5']] } }
+    ],
+    fit: 'Bitrix24 manages bookings, catering sales, kitchen checklists and guest retention alongside your restaurant POS.'
+  },
+
+  travel: {
+    accent: '#0D9488', soft: '#CCFBF1', ink: '#115E59', accent2: '#2563EB',
+    hero: {
+      eyebrow: 'Bitrix24 Travel CRM · Tour operators · DMCs · Visa agencies',
+      title: ['Turn trip enquiries into ', 'booked itineraries', '.'],
+      lead: 'Holiday leads, custom itinerary quotes, visa & passport checklists, supplier follow-ups and instalment reminders in one CRM.',
+      note: 'Great for outbound, inbound and Dubai/India DMC teams.'
+    },
+    segments: [
+      { who: 'holiday & tour operators', shows: ['Leads go cold', 'Itineraries in Word'], explore: ['Trip pipeline', 'Itinerary quotes', 'WhatsApp sharing'] },
+      { who: 'Dubai & international DMCs', shows: ['Supplier delays', 'Currency & margin tracking'], explore: ['Supplier tasks', 'Costing', 'B2B agent CRM'] },
+      { who: 'visa & corporate travel desks', shows: ['Missing documents', 'Missed renewals'], explore: ['Doc checklists', 'Visa alerts', 'Corporate SLAs'] }
+    ],
+    whoLead: 'Different trips, one method: reply first with a clear itinerary, track every document, and keep travellers coming back. Scroll down to follow one trip.',
+    storyEyebrow: 'The traveller journey', storyTitle: ['Now, let’s follow ', 'one trip.'], storyLead: 'From the first holiday enquiry to boarding and repeat trips, here is what Bitrix24 does.', cta: 'Book a travel CRM demo',
+    steps: [
+      { key: 'lead', label: 'Enquiry', title: 'Ad, website & WhatsApp trip leads.', text: 'Leads arrive with destination, travel dates and pax count, routed to the right destination specialist.', tags: ['Ad & web leads', 'Destination routing', '15-min SLA'],
+        card: { title: 'New trip lead', who: 'Kapoor Family · 5 nights Dubai', meta: 'Meta Ad · 3 min ago', chips: ['4 pax', 'Jan travel'], status: 'Call within 15 min', rows: [['Destination', 'Dubai'], ['Budget', 'Mid-luxury'], ['Agent', 'Sana']] } },
+      { key: 'quote', label: 'Itinerary', title: 'Itineraries & CoPilot summaries.', text: 'CoPilot summarizes preferences from the call and helps send tailored day-by-day quotes on WhatsApp.', tags: ['CoPilot AI', 'WhatsApp quotes', 'Follow-up tasks'],
+        card: { title: 'Itinerary sent', who: 'ITN-209 · Dubai Explorer', meta: 'Opened on WhatsApp', chips: ['Flights + Hotel', 'Desert safari'], status: 'Follow-up tomorrow', rows: [['Version', 'Rev 2'], ['Deposit', 'Link ready'], ['Valid', '5 days']] } },
+      { key: 'docs', label: 'Docs & Visa', title: 'Passport, visa & payment checklists.', text: 'Automated WhatsApp nudges collect passports, photos and balance instalments before supplier cutoffs.', tags: ['Visa checklists', 'Instalment alerts', 'Voucher drive'],
+        card: { title: 'Pre-departure', who: 'Booking #TR-884', meta: 'Visas approved · Paid 100%', chips: ['Vouchers sent', 'Transfers booked'], status: 'Bon voyage message set', rows: [['Visas', '4/4 approved'], ['Payments', 'Cleared'], ['Departure', '12 Jan']] } }
+    ],
+    fit: 'Bitrix24 manages trip leads, quotes, visa/document checklists and supplier tasks across your travel consultants.'
+  },
+
+  'remote-work': {
+    accent: '#4338CA', soft: '#E0E7FF', ink: '#3730A3', accent2: '#0EA5E9',
+    hero: {
+      eyebrow: 'Bitrix24 for remote & hybrid teams · Chat · Video · Tasks · Drive',
+      title: ['One workspace for ', 'distributed teams', '.'],
+      lead: 'Daily check-ins, Kanban and Scrum tasks, HD video meetings with CoPilot notes, shared Drive and paperless approvals.',
+      note: 'Accessible on web, desktop and iOS/Android mobile apps.'
+    },
+    segments: [
+      { who: 'remote-first startups', shows: ['Too many chat & doc tools', 'No visibility'], explore: ['Team chat', 'Kanban & Scrum', 'Bitrix24 Drive'] },
+      { who: 'hybrid & multi-city offices', shows: ['Attendance & leave chaos', 'Meeting overload'], explore: ['Daily check-in', 'Leave approvals', 'CoPilot Follow-Up'] },
+      { who: 'distributed field & ops teams', shows: ['Updates lost on WhatsApp', 'Slow approvals'], explore: ['Mobile app', 'Expense workflows', 'Knowledge base'] }
+    ],
+    whoLead: 'Different locations, one workspace: check in, collaborate in context, and ship on time. Scroll down to see a remote workday.',
+    storyEyebrow: 'A remote workday', storyTitle: ['Now, let’s follow ', 'one workday.'], storyLead: 'From morning check-in to end-of-day summary, here is how distributed teams stay aligned.', cta: 'Book a workspace demo',
+    steps: [
+      { key: 'checkin', label: 'Check-in', title: 'One-click start of day & status.', text: 'Team members clock in from desktop or mobile, share daily plans and see who is online or on leave.', tags: ['Work-time tracking', 'Leave calendar', 'Mobile app'],
+        card: { title: 'Morning check-in', who: 'Product & Sales · 24 online', meta: '09:30 IST', chips: ['2 on leave', 'All synced'], status: 'Daily standup posted', rows: [['Checked in', '24 / 26'], ['On leave', '2'], ['Workspace', 'Bitrix24']] } },
+      { key: 'meet', label: 'Meet & AI', title: 'HD video calls with CoPilot notes.', text: 'Run video standups and client calls inside Bitrix24 — CoPilot automatically transcribes and lists action items.', tags: ['HD video calls', 'CoPilot Follow-Up', 'Action items'],
+        card: { title: 'Weekly sync', who: 'Q1 Launch · 28 min call', meta: 'CoPilot summary ready', chips: ['5 tasks created', 'Recording saved'], status: 'Shared in project feed', rows: [['Transcript', 'Saved'], ['Tasks', '5 assigned'], ['Next sync', 'Thu 10:00']] } },
+      { key: 'deliver', label: 'Deliver', title: 'Tasks, docs and approvals in one place.', text: 'Co-edit documents in Drive, track sprints on Kanban/Gantt and approve expenses without switching apps.', tags: ['Kanban & Gantt', 'Online docs', 'RPA approvals'],
+        card: { title: 'End of day', who: '14 tasks completed today', meta: 'Work report submitted', chips: ['Drive synced', 'Approvals clear'], status: 'Manager digest ready', rows: [['Completed', '14'], ['Approvals', '0 pending'], ['Utilisation', '84%']] } }
+    ],
+    fit: 'Bitrix24 replaces separate chat, video, drive, task and HR approval apps with one unified workspace.'
   }
 };
 

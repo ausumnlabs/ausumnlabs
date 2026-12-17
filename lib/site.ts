@@ -91,7 +91,14 @@ export const NAV: NavMenu[] = [
       { href: '/industries/healthcare', label: 'Healthcare', desc: 'Patient enquiries, appointments, follow-ups' },
       { href: '/industries/education', label: 'Education', desc: 'Admissions, counselling, fee follow-ups' },
       { href: '/industries/retail', label: 'Retail', desc: 'Stores, orders, repeat customers' },
-      { href: '/industries/professional-services', label: 'Service firms', desc: 'Clients, projects, billing' }
+      { href: '/industries/professional-services', label: 'Service firms', desc: 'Clients, projects, billing' },
+      { href: '/industries/legal', label: 'Legal & law firms', desc: 'Matters, deadlines, documents' },
+      { href: '/industries/it-agencies', label: 'IT & agencies', desc: 'Sprints, retainers, SLAs' },
+      { href: '/industries/call-center', label: 'Call center', desc: 'Queues, IVR, WhatsApp, SLAs' },
+      { href: '/industries/transportation-storage', label: 'Transportation & storage', desc: 'Shipments, slots, POD & billing' },
+      { href: '/industries/restaurant', label: 'Restaurant', desc: 'Reservations, catering, loyalty' },
+      { href: '/industries/travel', label: 'Travel CRM', desc: 'Itineraries, visas, bookings' },
+      { href: '/industries/remote-work', label: 'Remote work', desc: 'Distributed teams, tasks, video' }
     ]
   },
   {
