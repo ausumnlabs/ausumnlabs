@@ -55,7 +55,8 @@ export const NAV: NavMenu[] = [
       { href: '/real-estate', label: 'Real estate overview', desc: 'Our own real estate modules on Bitrix24' },
       { href: '/real-estate/brokers', label: 'Broker CRM', desc: 'Inventory by area, matching, visits, tokens' },
       { href: '/real-estate/builders', label: 'Builder CRM', desc: 'Towers, units, cost sheets, partner payouts' },
-      { href: '/real-estate/agencies', label: 'Agency CRM', desc: 'Teams, branches, lead routing, reports' }
+      { href: '/real-estate/agencies', label: 'Agency CRM', desc: 'Teams, branches, lead routing, reports' },
+      { href: '/dubai', label: 'Dubai & UAE CRM', desc: 'Property Finder, Bayut, Dubizzle & AED workflows' }
     ]
   },
   {

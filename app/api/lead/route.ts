@@ -75,6 +75,7 @@ export async function POST(req: Request) {
   const company = str(b.company, 160);
   const interest = str(b.interest, 80);
   const team = str(b.team, 40);
+  const region = str(b.region, 40);
   const msg = str(b.msg, 3000);
   const type = b.type === 'audit' || b.type === 'project' ? b.type : 'demo';
   const page = str(b.page, 200);
@@ -100,6 +101,7 @@ export async function POST(req: Request) {
     `Request: ${label}`,
     `Interested in: ${interest || '-'}`,
     `Team size: ${team || '-'}`,
+    region ? `Region: ${region}` : '',
     msg ? `Message: ${msg}` : '',
     page ? `Page: ${page}` : '',
     referrer ? `Referrer: ${referrer}` : ''

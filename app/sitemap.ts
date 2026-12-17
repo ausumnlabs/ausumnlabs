@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...AI_CAPS.map((c) => u(`/ai/${c.slug}`, 0.6)),
     u('/real-estate', 0.9),
     ...RE_MODULES.map((m) => u(`/real-estate/${m.slug}`, 0.7)),
+    u('/dubai', 0.9),
     u('/plans', 0.8, 'weekly'),
     u('/plans/on-premise', 0.6),
     u('/plans/compare', 0.6),

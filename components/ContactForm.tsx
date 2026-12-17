@@ -7,6 +7,7 @@ import { INTERESTS } from '@/lib/form';
 import { SITE } from '@/lib/site';
 
 const TEAMS = ['1 to 5', '6 to 50', '51 to 100', '101 to 250', 'More than 250'];
+const REGIONS = ['India', 'UAE / Dubai', 'Other'];
 
 export type Mode = 'demo' | 'audit' | 'project';
 
@@ -16,8 +17,8 @@ const MODES: Array<{ id: Mode; label: string; title: string; cta: string; msg: s
   { id: 'project', label: 'Website or app', title: 'Tell us about your project', cta: 'Discuss my project', msg: 'What do you want to build? (optional)', placeholder: 'e.g. A property listing website that sends enquiries to our CRM' }
 ];
 
-type Fields = { name: string; phone: string; email: string; company: string; interest: string; team: string; msg: string };
-const blank = (interest: string): Fields => ({ name: '', phone: '', email: '', company: '', interest, team: '6 to 50', msg: '' });
+type Fields = { name: string; phone: string; email: string; company: string; interest: string; team: string; region: string; msg: string };
+const blank = (interest: string): Fields => ({ name: '', phone: '', email: '', company: '', interest, team: '6 to 50', region: 'India', msg: '' });
 
 declare global {
   interface Window { turnstile?: { reset: (el?: string | HTMLElement) => void } }
@@ -142,6 +143,12 @@ export default function ContactForm({ initialMode, initialInterest, plan, note }
             <label htmlFor="c-team">Team size</label>
             <select id="c-team" name="team" value={f.team} onChange={set('team')}>
               {TEAMS.map((o) => <option key={o}>{o}</option>)}
+            </select>
+          </div>
+          <div className="field">
+            <label htmlFor="c-region">Region</label>
+            <select id="c-region" name="region" value={f.region} onChange={set('region')}>
+              {REGIONS.map((o) => <option key={o}>{o}</option>)}
             </select>
           </div>
         </div>
