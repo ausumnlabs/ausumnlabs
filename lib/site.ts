@@ -128,7 +128,7 @@ export const NAV: NavMenu[] = [
 export const FOOTER_COLS: Array<{ title: string; items: Array<[string, string]> }> = [
   { title: 'Platform', items: [['Bitrix24 CRM', '/bitrix24/crm'], ['Bitrix24 AI', '/ai'], ['Broker CRM', '/real-estate/brokers'], ['Builder CRM', '/real-estate/builders'], ['Plans and pricing', '/plans'], ['Plan finder', '/plans/finder']] },
   { title: 'Services', items: [['Bitrix24 implementation', '/services/bitrix24-implementation'], ['Custom web development', '/services/web-development'], ['Mobile app development', '/services/mobile-app-development'], ['AI solutions', '/services/ai-solutions'], ['IT consulting', '/services/it-consulting'], ['All services', '/services']] },
-  { title: 'Company', items: [['About', '/about'], ['Partner credentials', '/about/partner'], ['Guides', '/resources'], ['FAQ', '/resources/faq'], ['Privacy policy', '/privacy'], ['Terms of use', '/terms']] }
+  { title: 'Company', items: [['About', '/about'], ['Partner credentials', '/about/partner'], ['Locations (India & Dubai)', '/locations'], ['Guides', '/resources'], ['FAQ', '/resources/faq'], ['Privacy policy', '/privacy'], ['Terms of use', '/terms']] }
 ];
 
 export const ABOUT_NAV = [

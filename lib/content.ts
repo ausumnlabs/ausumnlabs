@@ -574,6 +574,75 @@ export type Comparison = {
   keywords: string[];
 };
 
+export type CityLocation = {
+  slug: string;
+  city: string;
+  region: string;
+  title: string;
+  lead: string;
+  focus: string[];
+  seoTitle: string;
+  seoDesc: string;
+  keywords: string[];
+};
+
+export const LOCATIONS: CityLocation[] = [
+  {
+    slug: 'bengaluru', city: 'Bengaluru', region: 'Karnataka',
+    title: 'Bitrix24 Silver Partner in Bengaluru.',
+    lead: 'In-person discovery, CRM setup, Broker & Builder real estate modules, custom web/mobile apps and team training from our Bengaluru office in Varthur.',
+    focus: ['In-person workshops and team training in Bengaluru', 'Real estate Broker & Builder CRM for East & North Bengaluru', 'IT, SaaS, healthcare, manufacturing and startup setups', 'WhatsApp, cloud telephony, Tally & ERP integrations'],
+    seoTitle: 'Bitrix24 Partner in Bengaluru | CRM, AI & Real Estate Setup',
+    seoDesc: 'Certified Bitrix24 Silver Partner in Bengaluru (Varthur). In-person CRM implementation, Vibe+ GenAI, Broker & Builder real estate modules, web/mobile apps and training.',
+    keywords: ['Bitrix24 partner Bengaluru', 'Bitrix24 Bangalore', 'CRM implementation Bengaluru', 'real estate CRM Bengaluru']
+  },
+  {
+    slug: 'mumbai', city: 'Mumbai', region: 'Maharashtra',
+    title: 'Bitrix24 Partner & CRM Implementation for Mumbai.',
+    lead: 'Remote and on-demand Bitrix24 CRM, Vibe+ AI, Builder & Broker real estate workflows, and Tally/ERP integrations for Mumbai & MMR businesses.',
+    focus: ['Builder & channel partner CRM for MMR developers', 'High-volume call center & WhatsApp Contact Center setups', 'Financial, legal, agency and manufacturing pipelines', 'Annual INR licensing with GST invoicing'],
+    seoTitle: 'Bitrix24 Partner in Mumbai | CRM, Real Estate & AI Setup',
+    seoDesc: 'Bitrix24 Silver Partner serving Mumbai & MMR: CRM implementation, Builder & Broker real estate modules, WhatsApp & telephony integration and Vibe+ AI.',
+    keywords: ['Bitrix24 partner Mumbai', 'Bitrix24 CRM Mumbai', 'real estate CRM Mumbai', 'CRM consultant Mumbai']
+  },
+  {
+    slug: 'delhi-ncr', city: 'Delhi NCR', region: 'Delhi, Gurugram & Noida',
+    title: 'Bitrix24 Partner for Delhi, Gurugram & Noida.',
+    lead: 'End-to-end Bitrix24 CRM, CoPilot AI, multi-branch Enterprise deployments and real estate inventory systems for Delhi NCR teams.',
+    focus: ['Multi-branch Enterprise & On-Premise deployments', 'Real estate Broker & Builder CRM for Gurugram & Noida', 'Manufacturing, B2B distribution and education admissions', 'Migration from Zoho, HubSpot, Salesforce or Excel'],
+    seoTitle: 'Bitrix24 Partner in Delhi NCR, Gurugram & Noida',
+    seoDesc: 'Bitrix24 implementation partner for Delhi, Gurugram & Noida: CRM setup, Enterprise & On-Premise, real estate CRM, WhatsApp integration and team training.',
+    keywords: ['Bitrix24 partner Delhi', 'Bitrix24 Gurugram', 'Bitrix24 Noida', 'real estate CRM Gurugram']
+  },
+  {
+    slug: 'hyderabad', city: 'Hyderabad', region: 'Telangana',
+    title: 'Bitrix24 Partner & IT Solutions for Hyderabad.',
+    lead: 'Bitrix24 CRM, Scrum & project delivery for IT firms, healthcare clinics, pharma/manufacturing and real estate teams in Hyderabad.',
+    focus: ['IT & agency Scrum, Kanban, SLA desk and retainer setups', 'Real estate Broker & Builder CRM for West Hyderabad', 'Healthcare clinic and diagnostic enquiry workflows', 'Custom REST API, Vibecode apps and BI Builder dashboards'],
+    seoTitle: 'Bitrix24 Partner in Hyderabad | CRM, IT & Real Estate',
+    seoDesc: 'Bitrix24 Silver Partner serving Hyderabad: CRM setup for IT services, healthcare, manufacturing and real estate, plus Vibe+ AI and BI Builder.',
+    keywords: ['Bitrix24 partner Hyderabad', 'Bitrix24 CRM Hyderabad', 'real estate CRM Hyderabad']
+  },
+  {
+    slug: 'pune', city: 'Pune', region: 'Maharashtra',
+    title: 'Bitrix24 CRM & Automation Partner for Pune.',
+    lead: 'Configure Bitrix24 around manufacturing RFQs, IT delivery, education admissions and real estate sales in Pune.',
+    focus: ['Manufacturing RFQ, dealer and dispatch pipelines', 'IT services & SaaS sales and support desks', 'Real estate project inventory and channel partner payouts', 'WhatsApp, IVR telephony and Tally integrations'],
+    seoTitle: 'Bitrix24 Partner in Pune | Manufacturing, IT & Real Estate CRM',
+    seoDesc: 'Bitrix24 Silver Partner serving Pune: CRM implementation for manufacturing, IT firms, education and real estate, with WhatsApp and ERP integrations.',
+    keywords: ['Bitrix24 partner Pune', 'Bitrix24 CRM Pune', 'manufacturing CRM Pune']
+  },
+  {
+    slug: 'chennai', city: 'Chennai', region: 'Tamil Nadu',
+    title: 'Bitrix24 Implementation & Support for Chennai.',
+    lead: 'Bitrix24 CRM, On-Premise deployments, factory & dealer pipelines, and WhatsApp automation for Chennai businesses.',
+    focus: ['Manufacturing, logistics and export-import CRM workflows', 'Healthcare, retail and multi-store customer tracking', 'On-Premise server setup and DevOps support', 'Role-based live online training for Tamil Nadu teams'],
+    seoTitle: 'Bitrix24 Partner in Chennai | CRM & On-Premise Setup',
+    seoDesc: 'Bitrix24 Silver Partner serving Chennai: CRM implementation, On-Premise setup, manufacturing & logistics workflows, and team training.',
+    keywords: ['Bitrix24 partner Chennai', 'Bitrix24 CRM Chennai', 'Bitrix24 Tamil Nadu']
+  }
+];
+
 export const COMPARISONS: Comparison[] = [
   {
     slug: 'bitrix24-vs-zoho',
