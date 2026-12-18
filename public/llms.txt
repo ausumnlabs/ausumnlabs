@@ -13,6 +13,7 @@
 - [Bitrix24 Tools & Platform](https://ausumnlabs.in/bitrix24)
 - [Bitrix24 BI Builder](https://ausumnlabs.in/bitrix24/bi-builder)
 - [Bitrix24 AI, CoPilot & Vibe+](https://ausumnlabs.in/ai)
+- [Bitrix24 Unity & Cowork Agent (BitrixGPT 6)](https://ausumnlabs.in/ai/unity)
 - [Real Estate CRM (India & Dubai)](https://ausumnlabs.in/real-estate)
 - [Dubai & UAE Bitrix24 Partner](https://ausumnlabs.in/dubai)
 - [India City Locations](https://ausumnlabs.in/locations)

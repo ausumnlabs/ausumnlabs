@@ -107,6 +107,20 @@ export type AICap = {
 };
 
 export const AI_CAPS: AICap[] = [
+  { slug: 'unity', label: 'Unity & Cowork', avail: 'New · BitrixGPT 6', title: 'Where all your tools come together, powered by AI.', text: 'Meet Bitrix24 Unity and Cowork Agent: brief Cowork like a colleague. It finds the data, prepares files, builds apps with Vibecode and moves deals along — and waits for your OK before changing anything.',
+    points: [
+      'Cowork Agent across Cowork, Vibecode, AI CRM, Calls and Teamwork',
+      'Powered by BitrixGPT 6 with human-in-the-loop approval before changes',
+      'Prepares meeting briefs from deal history, open tasks and talking points',
+      'Builds internal apps (leave forms, approvals, calendars) via Vibecode',
+      'Spots stalled deals and drafts follow-ups waiting for your OK'
+    ],
+    asks: [
+      { a: "Prepare me for tomorrow's meeting", o: 'Cowork Agent:\nBrief ready: deal history, open tasks, 3 talking points.\nWaiting for your OK to share with the team.' },
+      { a: 'Which deals need attention?', o: 'Cowork Agent (AI CRM):\n3 deals stalled. Follow-ups drafted, waiting for your OK.' },
+      { a: 'Build me a vacation request app', o: 'Cowork Agent (Vibecode):\nApp ready: request form, approvals and a team calendar.' }
+    ],
+    seoTitle: 'Bitrix24 Unity & Cowork Agent (BitrixGPT 6)', seoDesc: 'Bitrix24 Unity brings Cowork Agent, Vibecode, AI CRM, Calls and Teamwork together on BitrixGPT 6. Implemented by Ausumn Labs for India and Dubai.' },
   { slug: 'copilot', label: 'CoPilot', avail: 'Cloud and On-Premise', title: 'An assistant in every part of your workspace.', text: 'CoPilot works inside chat, CRM, tasks, feed, video calls, sites and email.',
     points: ['Transcribes and summarizes client calls', 'Fills in lead and deal fields', 'Drafts tasks, checklists and messages', 'Turns voice messages into tasks', 'Gives follow-up notes after video calls'],
     asks: [{ a: "Summarize today's client call", o: 'Client asked for a revised quote and delivery by month-end.\nAction: send the updated quote and book a review call.' }, { a: 'Draft a reply to this WhatsApp enquiry', o: 'Thanks for reaching out. I can share two options that fit your budget today. Is a call at 5 pm convenient?' }],
@@ -725,6 +739,7 @@ export const COMPARISONS: Comparison[] = [
 ];
 
 export const UPDATES = [
+  { date: 'Dec 2026', title: 'Bitrix24 Unity & Cowork Agent (BitrixGPT 6)', text: 'Cowork, Vibecode, AI CRM, Calls and Teamwork united under Cowork Agent — brief it in plain language, review the plan and approve before anything changes.' },
   { date: '14 Dec – 10 Mar', title: 'Vibe+ Launch Offer: up to 40% off', text: 'Bitrix24 Cloud Vibe+ annual plans are available with up to 40% off launch pricing, unlocking CoPilot AI, Vibecode app builder and MCP.' },
   { date: 'Aug 2026', title: 'Vibe+ plans announced', text: 'Bitrix24 introduced plans with Vibecode, unlimited AI, MCP and higher limits.' },
   { date: 'June 2026', title: 'Vibecode, AI projects and Check-in 2.0', text: 'Bitrix24 described no-code app building, AI in projects, Open Sync and AI agents.' },

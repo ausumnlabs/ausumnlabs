@@ -43,6 +43,7 @@ export const NAV: NavMenu[] = [
     id: 'ai', label: 'AI', href: '/ai',
     items: [
       { href: '/ai', label: 'AI overview', desc: 'What AI can do inside your Bitrix24' },
+      { href: '/ai/unity', label: 'Bitrix24 Unity & Cowork', desc: 'Cowork Agent, BitrixGPT 6, Vibecode & AI CRM' },
       { href: '/ai/copilot', label: 'CoPilot', desc: 'Your assistant across CRM, tasks, chat, calls' },
       { href: '/ai/automation-studio', label: 'Automation Studio', desc: 'Describe a workflow and AI creates it' },
       { href: '/ai/vibecode', label: 'Vibecode apps', desc: 'Describe an app and AI builds it' },

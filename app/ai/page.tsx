@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Hero } from '@/components/Hero';
 import { TILES } from '@/lib/hero-tiles';
-import { CtaBand, JsonLd } from '@/components/ui';
+import { CtaBand, JsonLd, Screen } from '@/components/ui';
 import { AI_CAPS } from '@/lib/content';
 import { breadcrumbLd, pageMeta, serviceLd } from '@/lib/seo';
 import { AiControl, AiNav } from './shared';
@@ -23,6 +23,19 @@ export default function AiPage() {
       <Hero eyebrow="AI for real business work" title={['Describe the work. ', 'Let AI help run it.']} lead="Bitrix24 now brings AI into sales, projects, chat, automation and custom apps. We help you choose what is useful, set it up safely and get your team using it." tiles={TILES.ai}
         actions={<><Link className="btn primary" href="/contact?interest=ai">See AI in a live demo</Link><Link className="btn ghost" href="/ai/vibe-plus">What is Vibe+?</Link></>} />
       <AiNav current="/ai" />
+      <section className="sec">
+        <div className="wrap">
+          <div className="shot-row">
+            <div className="shot-text">
+              <span className="pill ember">New · Bitrix24 Unity &amp; BitrixGPT 6</span>
+              <h2 className="d2">Uniting people and AI with <span className="serif" style={{ color: 'var(--ember-ink)' }}>Cowork Agent.</span></h2>
+              <p className="lead">Cowork, Vibecode, AI CRM, Calls and Teamwork work together — brief Cowork like a colleague, review its plan, and approve before it changes anything.</p>
+              <div><Link className="btn primary" href="/ai/unity">Explore Bitrix24 Unity →</Link></div>
+            </div>
+            <Screen src="/screens/bitrix24-unity.jpg" w={1280} h={800} alt="Bitrix24 Unity overview with Cowork Agent" caption="Bitrix24 Unity: Cowork, Vibecode, AI CRM, Calls and Teamwork powered by Cowork Agent." eager />
+          </div>
+        </div>
+      </section>
       <section className="sec white">
         <div className="wrap">
           <div className="head"><p className="eyebrow" style={{ margin: 0 }}>Three levels</p><h2 className="d2">Start simple. Go as far as your business needs.</h2></div>
