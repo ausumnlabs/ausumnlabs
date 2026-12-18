@@ -68,7 +68,8 @@ export const NAV: NavMenu[] = [
       { href: '/plans', label: 'Cloud and Vibe+ plans', desc: 'Compare plans and prices' },
       { href: '/plans/on-premise', label: 'On-Premise editions', desc: 'Bitrix24 on your own server' },
       { href: '/plans/compare', label: 'Compare all features', desc: 'Plan by plan feature table' },
-      { href: '/plans/finder', label: 'Plan finder', desc: 'Answer four questions, get a plan' }
+      { href: '/plans/finder', label: 'Plan finder', desc: 'Answer four questions, get a plan' },
+      { href: '/roi-calculator', label: 'ROI calculator', desc: 'Estimate recovered leads in INR or AED' }
     ]
   },
   {

@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     u('/plans/on-premise', 0.6),
     u('/plans/compare', 0.6),
     u('/plans/finder', 0.5),
+    u('/roi-calculator', 0.8),
     u('/services', 0.8),
     ...SERVICES.map((s) => u(`/services/${s.slug}`, s.group === 'build' || s.slug === 'bitrix24-implementation' ? 0.9 : 0.7)),
     u('/industries', 0.7),
