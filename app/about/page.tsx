@@ -7,9 +7,9 @@ import { ABOUT_NAV as aboutNav } from '@/lib/site';
 export const metadata = pageMeta({
   title: 'About Ausumn Labs, Bengaluru',
   ogTitle: 'Built around how Indian businesses really sell.',
-  description: 'Ausumn Labs (Ausumn Online Services Pvt Ltd) is a Bengaluru technology company and Bitrix24 Silver Partner offering CRM, web, mobile, AI and complete IT solutions.',
+  description: 'Ausumn Labs is a part of Ausumn Team Online Service Private Limited — a Bengaluru technology company and certified Bitrix24 Silver Partner offering CRM, web, mobile, AI and complete IT solutions.',
   path: '/about',
-  keywords: ['Ausumn Labs', 'Ausumn Online Services', 'IT company Bengaluru', 'Bitrix24 partner Bengaluru']
+  keywords: ['Ausumn Labs', 'Ausumn Team Online Service Private Limited', 'IT company Bengaluru', 'Bitrix24 Silver Partner Bengaluru']
 });
 
 export default function About() {
@@ -22,7 +22,7 @@ export default function About() {
         <div className="wrap g2">
           <div className="stack" style={{ gap: 18 }}>
             <h2 className="d2">Software is the easy part. Your process comes first.</h2>
-            <p className="lead">Ausumn Labs is a Bengaluru technology company and Bitrix24 Silver Partner. Bitrix24 is our main focus, and real estate is where we go deepest.</p>
+            <p className="lead">Ausumn Labs (a part of Ausumn Team Online Service Private Limited) is a Bengaluru technology company and certified Bitrix24 Silver Partner. Bitrix24 is our main focus, and real estate is where we go deepest.</p>
             <p className="body">Other partners could not deliver the complete real estate solution we wanted, so we started building our own, on our own portal, beginning with brokers.</p>
             <p className="body">Around the CRM, we build what growing businesses need: websites and web apps, mobile apps, AI and automation, dashboards and cloud hosting. One team, accountable for the whole picture.</p>
           </div>

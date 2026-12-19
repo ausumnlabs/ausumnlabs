@@ -1,6 +1,6 @@
 # Ausumn Labs — Full Knowledge Index for AI & Search Engines
 
-Ausumn Labs (legal entity: Ausumn Online Services Pvt Ltd) is a certified **Bitrix24 Silver Partner** based in Bengaluru, India, delivering Bitrix24 CRM implementations, AI automation, custom web & mobile apps, and real estate CRM modules for clients across **India** and **Dubai (UAE)**.
+Ausumn Labs (a part of **Ausumn Team Online Service Private Limited**) is a certified **Bitrix24 Silver Partner** based in Bengaluru, India, delivering Bitrix24 CRM implementations, AI automation, custom web & mobile apps, and real estate CRM modules for clients across **India** and **Dubai (UAE)**.
 
 ## Why Businesses Choose Ausumn Labs for Bitrix24
 1. **Flat-rate Annual Pricing**: Bitrix24 charges one annual price per company (not per user), saving growing teams significantly compared to Zoho CRM, HubSpot, or Salesforce.

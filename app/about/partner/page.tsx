@@ -5,11 +5,11 @@ import { breadcrumbLd, pageMeta } from '@/lib/seo';
 import { ABOUT_NAV as aboutNav } from '@/lib/site';
 
 export const metadata = pageMeta({
-  title: 'Bitrix24 Silver Partner Credentials',
-  ogTitle: 'Why you can trust our Bitrix24 work.',
-  description: 'Ausumn Labs is a certified Bitrix24 Silver Partner in Bengaluru, helping businesses plan, deploy, configure, customize, integrate and train teams on Bitrix24.',
+  title: 'Bitrix24 Silver Partner Certificate — Ausumn Team Online Service Private Limited',
+  ogTitle: 'Certified Bitrix24 Silver Partner (Ausumn Team Online Service Private Limited).',
+  description: 'Ausumn Labs is a part of Ausumn Team Online Service Private Limited, a certified Bitrix24 Silver Partner in Bengaluru helping businesses plan, deploy, customize, integrate and train teams on Bitrix24.',
   path: '/about/partner',
-  keywords: ['Bitrix24 Silver Partner', 'certified Bitrix24 partner India', 'Bitrix24 partner Bengaluru']
+  keywords: ['Bitrix24 Silver Partner', 'Ausumn Team Online Service Private Limited', 'certified Bitrix24 partner India', 'Bitrix24 partner Bengaluru']
 });
 
 export default function Partner() {
@@ -19,15 +19,11 @@ export default function Partner() {
       <PageHero eyebrow="Partner credentials" title="Why you can trust our Bitrix24 work." tiles={TILES.about} />
       <SubNav label="Company" items={aboutNav} current="/about/partner" />
       <section className="sec">
-        <div className="wrap g2">
+        <div className="wrap g2" style={{ alignItems: 'center' }}>
           <div className="stack" style={{ gap: 18 }}>
-            <span className="pill ember">Bitrix24 Silver Partner</span>
+            <span className="pill ember">Bitrix24 Silver Partner · Valid until March 6, 2027</span>
             <h2 className="d2">A certified partner, close to your team.</h2>
-            <p className="lead">Bitrix24 partners help businesses plan, deploy, configure, customize, integrate and train employees. We do all of this from Bengaluru, in person or online.</p>
-            <div className="row btns"><Link className="btn primary" href="/contact">Talk to our team</Link></div>
-          </div>
-          <div className="card">
-            <h3 className="h4">What our partner status means for you</h3>
+            <p className="lead">Ausumn Labs is a part of <b>Ausumn Team Online Service Private Limited</b>, certified as a Bitrix24 Silver Partner. We help businesses plan, deploy, configure, customize, integrate and train employees from Bengaluru — serving India and Dubai.</p>
             <ul className="check">
               <li>Help with Bitrix24 licences, upgrades and annual renewals with GST invoicing</li>
               <li>Help choosing between Essentials, Vibe+ (GenAI) and On-Premise</li>
@@ -35,6 +31,19 @@ export default function Partner() {
               <li>Local implementation, training and ongoing support</li>
               <li>One accountable team for setup, apps and integrations</li>
             </ul>
+            <div className="row btns"><Link className="btn primary" href="/contact">Talk to our team</Link></div>
+          </div>
+          <div className="card" style={{ padding: 16, alignItems: 'center' }}>
+            <img
+              src="/brand/bitrix24-silver-partner-certificate.png"
+              width={595}
+              height={842}
+              alt="Official Bitrix24 Silver Partner Certificate issued to Ausumn Team Online Service Private Limited"
+              style={{ width: '100%', maxWidth: 420, height: 'auto', borderRadius: 12, border: '1px solid var(--line)' }}
+            />
+            <p className="small" style={{ marginTop: 10, textAlign: 'center' }}>
+              Official Bitrix24 Silver Partner Certificate issued to Ausumn Team Online Service Private Limited (valid until March 6, 2027).
+            </p>
           </div>
         </div>
       </section>

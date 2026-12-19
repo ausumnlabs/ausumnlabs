@@ -1,6 +1,6 @@
 # Ausumn Labs — Bitrix24 Silver Partner (India & Dubai)
 
-> Ausumn Labs (`ausumnlabs.in`) is a certified Bitrix24 Silver Partner headquartered in Bengaluru, India, serving businesses across India and Dubai (UAE). We implement Bitrix24 CRM, Bitrix24 Vibe+ (GenAI), CoPilot AI, Vibecode apps, MCP Server, BI Builder, and On-Premise deployments, alongside custom web, mobile, AI, and cloud solutions.
+> Ausumn Labs (`ausumnlabs.in`), a part of **Ausumn Team Online Service Private Limited**, is a certified Bitrix24 Silver Partner headquartered in Bengaluru, India, serving businesses across India and Dubai (UAE). We implement Bitrix24 CRM, Bitrix24 Vibe+ (GenAI), CoPilot AI, Vibecode apps, MCP Server, BI Builder, and On-Premise deployments, alongside custom web, mobile, AI, and cloud solutions.
 
 ## Key Capabilities & Entities
 - **Bitrix24 Silver Partner**: Official implementation, annual licensing with GST invoicing, data migration (Excel, Zoho, HubSpot, Salesforce), WhatsApp Business API & cloud telephony, and role-based training.

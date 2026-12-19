@@ -11,9 +11,12 @@ export default function Footer() {
               <Link className="logo" href="/" aria-label="Ausumn Labs home">
                 <img src="/brand/ausumn-labs.svg" alt="Ausumn Labs" width={125} height={60} />
               </Link>
-              <p className="small" style={{ marginTop: 8, maxWidth: '32ch' }}>
-                Bitrix24 Silver Partner and complete IT solutions, Bengaluru. {SITE.legalName}.
+              <p className="small" style={{ marginTop: 8, maxWidth: '34ch' }}>
+                Bitrix24 Silver Partner and complete IT solutions, Bengaluru. Ausumn Labs is a part of {SITE.legalName}.
               </p>
+              <Link className="pill ember" href="/about/partner" style={{ marginTop: 10 }}>
+                Bitrix24 Silver Partner ✓
+              </Link>
             </div>
             {FOOTER_COLS.map((c) => (
               <div key={c.title}>
