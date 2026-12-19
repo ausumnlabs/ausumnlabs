@@ -779,6 +779,132 @@ export const ENTERPRISE_TIERS: Array<[number, string, number]> = [
 ];
 
 // On-Premise list prices in INR per year (bitrix24.in, checked 16 Nov 2026).
+export type PlanDetail = {
+  slug: 'basic' | 'standard' | 'professional' | 'enterprise';
+  name: string;
+  users: string;
+  storage: string;
+  yearInr: number;
+  tagline: string;
+  who: string;
+  highlights: string[];
+  vibeAdds: string[];
+  faqs: Array<{ q: string; a: string }>;
+  seoTitle: string;
+  seoDesc: string;
+  keywords: string[];
+};
+
+export const PLAN_DETAILS: PlanDetail[] = [
+  {
+    slug: 'basic',
+    name: 'Bitrix24 Basic Plan',
+    users: 'Up to 5 users',
+    storage: '24 GB cloud storage',
+    yearInr: 22920,
+    tagline: 'Start your sales pipeline, WhatsApp & telephony for up to 5 users at one flat annual price.',
+    who: 'Small teams, boutique agencies, startups and solo-plus-assistant setups moving off Excel.',
+    highlights: [
+      'Up to 5 users included in one flat ₹22,920/year price (no per-seat fee)',
+      'Sales pipelines, leads, deals, contacts and recurring deals',
+      'Online payments and WhatsApp / telephony Contact Center integration',
+      'Tasks, Kanban, Gantt, team chat, HD video calls and Drive'
+    ],
+    vibeAdds: [
+      'Basic Vibe+ adds Vibecode AI app builder and unlimited REST API / Market access',
+      'Launch offer: up to 40% off Cloud Vibe+ annual plans (Dec 14 – Mar 10)'
+    ],
+    faqs: [
+      { q: 'What is the Bitrix24 Basic plan price in India?', a: 'Bitrix24 Basic is ₹22,920 per year (flat rate for up to 5 users, GST extra), billed annually.' },
+      { q: 'Does Bitrix24 Basic include WhatsApp and telephony?', a: 'Yes. Basic includes Contact Center integrations for WhatsApp, telephony, live chat and CRM web forms.' },
+      { q: 'Can we upgrade from Basic to Standard later?', a: 'Yes. You can upgrade anytime to Standard (50 users) or Professional (100 users) without losing your CRM data.' }
+    ],
+    seoTitle: 'Bitrix24 Basic Plan Price in India (₹22,920/yr for 5 Users)',
+    seoDesc: 'Bitrix24 Basic plan in India: ₹22,920/year flat for 5 users, 24 GB storage, CRM pipelines, WhatsApp & telephony integration. Buy with GST invoice & setup from Ausumn Labs.',
+    keywords: ['Bitrix24 Basic plan', 'Bitrix24 Basic price India', 'Bitrix24 5 users plan', 'Bitrix24 Basic Vibe+']
+  },
+  {
+    slug: 'standard',
+    name: 'Bitrix24 Standard Plan',
+    users: 'Up to 50 users',
+    storage: '100 GB cloud storage',
+    yearInr: 57480,
+    tagline: 'Unlimited leads, invoices, e-signature and WhatsApp marketing for up to 50 users.',
+    who: 'Growing SMBs, real estate brokerages, clinics, institutes and multi-team offices (6–50 staff).',
+    highlights: [
+      'Up to 50 users included at ₹57,480/year flat (just ~₹1,150 per user for the entire year)',
+      'Unlimited leads, deals, estimates and invoices',
+      'E-signature and WhatsApp / email marketing campaigns',
+      'Unlimited projects, Kanban/Gantt/Scrum boards and shared calendars'
+    ],
+    vibeAdds: [
+      'Standard Vibe+ unlocks Unlimited AI (CoPilot across CRM, calls, tasks & chat)',
+      'Includes Vibecode app builder, MCP server and unlimited REST API / Market access'
+    ],
+    faqs: [
+      { q: 'What is the Bitrix24 Standard plan price in India?', a: 'Bitrix24 Standard is ₹57,480 per year (flat rate for up to 50 users, GST extra), billed annually.' },
+      { q: 'Does Standard include unlimited leads and invoices?', a: 'Yes. Unlike Basic, Standard removes limits on leads, estimates, invoices, projects and adds e-signature and WhatsApp marketing.' },
+      { q: 'What does Standard Vibe+ add?', a: 'Standard Vibe+ adds unlimited CoPilot AI usage, Vibecode AI app builder, MCP server and unlimited REST API access.' }
+    ],
+    seoTitle: 'Bitrix24 Standard Plan Price in India (₹57,480/yr for 50 Users)',
+    seoDesc: 'Bitrix24 Standard plan in India: ₹57,480/year flat for up to 50 users, 100 GB storage, unlimited leads, invoices, e-signature & WhatsApp marketing. Setup by Ausumn Labs.',
+    keywords: ['Bitrix24 Standard plan', 'Bitrix24 Standard price India', 'Bitrix24 50 users plan', 'Bitrix24 Standard Vibe+']
+  },
+  {
+    slug: 'professional',
+    name: 'Bitrix24 Professional Plan',
+    users: 'Up to 100 users',
+    storage: '1 TB cloud storage',
+    yearInr: 115080,
+    tagline: 'Full sales automation, call tracking, RPA, HR tools and BI analytics for up to 100 users.',
+    who: 'High-volume sales teams, real estate builders & agencies, call centers, manufacturers and 50–100 user companies.',
+    highlights: [
+      'Up to 100 users and 1 TB storage at ₹1,15,080/year flat for the whole company',
+      'Sales automation rules, 15-minute SLA alerts and call tracking',
+      'Email marketing, online booking, Smart Processes and custom pipelines',
+      'RPA workflow approvals, HR management tools and BI Builder analytics'
+    ],
+    vibeAdds: [
+      'Professional Vibe+ unlocks Unlimited AI, AI automation agents, Vibecode & MCP server',
+      'Launch offer: up to 40% off Cloud Vibe+ annual plans (Dec 14 – Mar 10)'
+    ],
+    faqs: [
+      { q: 'What is the Bitrix24 Professional plan price in India?', a: 'Bitrix24 Professional is ₹1,15,080 per year (flat rate for up to 100 users, 1 TB storage, GST extra).' },
+      { q: 'Why do most growing sales and real estate teams choose Professional?', a: 'Sales automation rules, call tracking, RPA approvals, HR tools and Sales Intelligence start on the Professional plan.' },
+      { q: 'Do you help configure automation and migrate data on Professional?', a: 'Yes. As a Bitrix24 Silver Partner, Ausumn Labs sets up your pipelines, 15-minute SLA alerts, WhatsApp/telephony, BI dashboards and data migration.' }
+    ],
+    seoTitle: 'Bitrix24 Professional Plan Price in India (₹1,15,080/yr for 100 Users)',
+    seoDesc: 'Bitrix24 Professional plan in India: ₹1,15,080/year flat for 100 users, 1 TB storage, sales automation, call tracking, RPA, HR & BI analytics. Buy with GST invoice & setup.',
+    keywords: ['Bitrix24 Professional plan', 'Bitrix24 Professional price India', 'Bitrix24 100 users plan', 'Bitrix24 Professional Vibe+']
+  },
+  {
+    slug: 'enterprise',
+    name: 'Bitrix24 Enterprise Plan',
+    users: '250 to 10,000 users',
+    storage: '3 TB to 30 TB storage',
+    yearInr: 230280,
+    tagline: 'Unlimited branches, Active Directory, custom branding and priority AI for large organizations.',
+    who: 'Large enterprises, multi-branch groups, national builders, hospital chains and 250+ user organizations.',
+    highlights: [
+      'Starts at ₹2,30,280/year for 250 users (3 TB) and scales up to 10,000 users (30 TB)',
+      'Unlimited branches with separate pipelines, permissions and reporting',
+      'Active Directory / SSO, login history and custom portal branding',
+      'Priority support, high-performance clustering and full RPA + BI Builder'
+    ],
+    vibeAdds: [
+      'Enterprise Vibe+ adds priority AI processing, Vibecode, MCP server and unlimited REST API',
+      'Also available as self-hosted On-Premise for full data residency'
+    ],
+    faqs: [
+      { q: 'What is the Bitrix24 Enterprise plan price in India?', a: 'Bitrix24 Enterprise starts at ₹2,30,280 per year for 250 users (3 TB) and scales up to 10,000 users.' },
+      { q: 'Should we choose Enterprise Cloud or On-Premise?', a: 'Choose Enterprise Cloud for fast rollout without server maintenance; choose On-Premise if you require your own server, source code access or strict data residency.' }
+    ],
+    seoTitle: 'Bitrix24 Enterprise Plan Price in India (250 to 10,000 Users)',
+    seoDesc: 'Bitrix24 Enterprise plan in India: from ₹2,30,280/year for 250+ users, unlimited branches, Active Directory, custom branding & priority AI.',
+    keywords: ['Bitrix24 Enterprise plan', 'Bitrix24 Enterprise price India', 'Bitrix24 250 users plan']
+  }
+];
+
 export const ONPREM_INR = { business: 299990, enterprise: 2099990 };
 
 export const inr = (n: number) => `₹${n.toLocaleString('en-IN')}`;

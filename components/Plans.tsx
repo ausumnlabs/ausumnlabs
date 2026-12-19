@@ -64,7 +64,10 @@ export function PlanCards() {
               <p className="small" style={{ fontWeight: 600, color: 'var(--text)' }}>{p.size}</p>
             )}
             <ul className="check">{p.points.map((x) => <li key={x}>{x}</li>)}</ul>
-            <Link className={p.best ? 'btn primary small' : 'btn ghost small'} style={{ marginTop: 'auto' }} href={`/contact?interest=plans&plan=${encodeURIComponent(p.name)}`}>Get a quote</Link>
+            <div className="stack" style={{ gap: 8, marginTop: 'auto' }}>
+              <Link className={p.best ? 'btn primary small' : 'btn ghost small'} href={`/contact?interest=plans&plan=${encodeURIComponent(p.name)}`}>Get a quote</Link>
+              {p.key !== 'free' && !vibe && <Link className="linkbtn" style={{ justifyContent: 'center', fontSize: 13 }} href={`/plans/${p.key}`}>Full {p.name} details →</Link>}
+            </div>
           </div>
         ))}
       </div>
