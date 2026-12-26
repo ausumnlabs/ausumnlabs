@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Script from 'next/script';
 import { useEffect, useRef, useState } from 'react';
 import { INTERESTS } from '@/lib/form';
+import { trackEvent } from '@/lib/analytics';
 import { SITE } from '@/lib/site';
 
 const TEAMS = ['1 to 5', '6 to 50', '51 to 100', '101 to 250', 'More than 250'];
@@ -79,6 +80,7 @@ export default function ContactForm({ initialMode, initialInterest, plan, note }
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || !data.ok) throw new Error(data.error || 'Something went wrong');
+      trackEvent('generate_lead', { lead_type: mode, interest: f.interest, region: f.region, page: window.location.pathname });
       setState('sent');
     } catch (err) {
       setState('error');

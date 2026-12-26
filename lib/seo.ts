@@ -84,8 +84,14 @@ export function orgLd() {
       logo: `${SITE.url}/brand/ausumn-labs.svg`,
       email: SITE.seoEmail,
       telephone: SITE.phone,
+      sameAs: [SITE.linkedin],
       slogan: 'Complete IT Solutions',
       description: SITE.description,
+      hasCredential: {
+        '@type': 'EducationalOccupationalCredential',
+        credentialCategory: 'Partner Certification',
+        name: 'Bitrix24 Silver Partner'
+      },
       knowsAbout: [
         'Bitrix24', 'Bitrix24 CRM', 'Bitrix24 Vibe+', 'Bitrix24 CoPilot AI', 'Bitrix24 Vibecode', 'CRM implementation',
         'Real estate CRM', 'Real estate CRM Dubai', 'Property Finder CRM', 'Bayut CRM', 'Business process automation',

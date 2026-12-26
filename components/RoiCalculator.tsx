@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
+import { trackEvent } from '@/lib/analytics';
 
 type Currency = 'INR' | 'AED';
 
@@ -94,7 +95,11 @@ export function RoiCalculator() {
           With 15-minute callback SLAs, WhatsApp reminders and CoPilot follow-ups, you recover roughly <b>{recoveredLeads} enquiries/month</b> ({monthlyRecoveredDeals} extra closed deals/month).
         </p>
         <div className="row btns">
-          <Link className="btn primary" href={`/contact?type=audit&interest=bitrix24&topic=${encodeURIComponent(note)}`}>
+          <Link
+            className="btn primary"
+            href={`/contact?type=audit&interest=bitrix24&topic=${encodeURIComponent(note)}`}
+            onClick={() => trackEvent('roi_calculator_cta', { currency: cur, leads, annual_recovered: annualRecovered })}
+          >
             Get a free CRM audit →
           </Link>
         </div>

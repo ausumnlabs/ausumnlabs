@@ -10,6 +10,7 @@ export const SITE = {
   email: 'hello@ausumnlabs.in',
   seoEmail: 'ausumnlabs@gmail.com',
   whatsapp: 'https://wa.me/917019093753',
+  linkedin: 'https://www.linkedin.com/company/145643339/',
   address: {
     street: 'Prestige Lakeside Habitat, Varthur',
     city: 'Bengaluru',
